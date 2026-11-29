@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T00:53:26.502Z",
+  "generatedAt": "2026-11-29T12:45:14.983Z",
   "changes": [
     {
-      "detectedAt": "2026-11-29T00:53:26.502Z",
+      "detectedAt": "2026-11-29T12:45:14.983Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "a71da69d4fa93f60093bcdba9e69daa8146f037e7a9c5e0a535d3ef98f51873b",
-      "newHash": "5324f407bf30beca05e53e12c3f566b94ea967f2215a49a2f91122bfb9c593e8",
+      "previousHash": "5324f407bf30beca05e53e12c3f566b94ea967f2215a49a2f91122bfb9c593e8",
+      "newHash": "0b3043a40f691898a21f58e9b883d3d3a17684679c7b47ea89709cfdd9da4afc",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -14,34 +14,6 @@
         "weight": 0.7
       },
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
-    },
-    {
-      "detectedAt": "2026-11-29T00:53:26.502Z",
-      "toolId": "kimi",
-      "toolName": "Kimi",
-      "previousHash": "7dbaea17dfcee6d2bf3bfdc4b26444ae6332b6e05d84b67a5f2c395bddc7786d",
-      "newHash": "8328151f75cc8c1a58f522dcb85ee6207d5dfd1c4d1ea32880b7698bbcd2a29d",
-      "confidence": 0.845,
-      "source": {
-        "type": "doc",
-        "url": "https://platform.moonshot.ai/docs",
-        "weight": 0.75
-      },
-      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
-    },
-    {
-      "detectedAt": "2026-11-29T00:53:26.502Z",
-      "toolId": "glm",
-      "toolName": "GLM",
-      "previousHash": "be8acc631b03d31e7f0d4e67fe0a5c5ba464b280c3ca1e927b1391725679ede7",
-      "newHash": "9a5067ff407a9bc1a46af34510b38d71adea773fcb728b677c4536f2823eac82",
-      "confidence": 0.834,
-      "source": {
-        "type": "doc",
-        "url": "https://open.bigmodel.cn/dev/api",
-        "weight": 0.75
-      },
-      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
     }
   ]
 }
