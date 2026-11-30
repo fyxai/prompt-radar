@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:19:59.536Z",
+  "generatedAt": "2026-11-30T04:57:01.794Z",
   "tools": {
     "claude-code": [
       {
@@ -2108,6 +2108,20 @@
         "toolName": "Claude Code",
         "previousHash": "0b3043a40f691898a21f58e9b883d3d3a17684679c7b47ea89709cfdd9da4afc",
         "newHash": "66662ecdbc4d1374256308cb2acfd26b62a49404ad9e78de0482858ff985b144",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-11-30T04:57:01.794Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "66662ecdbc4d1374256308cb2acfd26b62a49404ad9e78de0482858ff985b144",
+        "newHash": "7765bdea1badfbe689f8a622bec4f595a5df6e5187cdb9bdca986d3381d73686",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -26412,6 +26426,20 @@
         "toolName": "Doubao",
         "previousHash": "6c8aec3a3271f1d06615cffac1812aabd3571fcdd569850d18681639ca3ae1b1",
         "newHash": "ae0b9338e518ec4886ee20e400563b40c2a6ec275a16a9392552250d7c2bb4ed",
+        "confidence": 0.799,
+        "source": {
+          "type": "doc",
+          "url": "https://www.volcengine.com/docs/82379",
+          "weight": 0.75
+        },
+        "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用注意事项 迁移到方舟官方 SD…"
+      },
+      {
+        "detectedAt": "2026-11-30T04:57:01.794Z",
+        "toolId": "doubao",
+        "toolName": "Doubao",
+        "previousHash": "ae0b9338e518ec4886ee20e400563b40c2a6ec275a16a9392552250d7c2bb4ed",
+        "newHash": "3dc3399cd99efec48a3a536cc1b219977e65509b82d2815038cd55ad5d532ec3",
         "confidence": 0.799,
         "source": {
           "type": "doc",
