@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T04:57:01.794Z",
+  "generatedAt": "2026-11-30T20:36:21.000Z",
   "changes": [
     {
-      "detectedAt": "2026-11-30T04:57:01.794Z",
+      "detectedAt": "2026-11-30T20:36:21.000Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "66662ecdbc4d1374256308cb2acfd26b62a49404ad9e78de0482858ff985b144",
-      "newHash": "7765bdea1badfbe689f8a622bec4f595a5df6e5187cdb9bdca986d3381d73686",
+      "previousHash": "7765bdea1badfbe689f8a622bec4f595a5df6e5187cdb9bdca986d3381d73686",
+      "newHash": "d33a1a3f223d0893d4f23a2ea611df2249ee91705417346abf1c6b1aededd349",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,18 +16,32 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-11-30T04:57:01.794Z",
-      "toolId": "doubao",
-      "toolName": "Doubao",
-      "previousHash": "ae0b9338e518ec4886ee20e400563b40c2a6ec275a16a9392552250d7c2bb4ed",
-      "newHash": "3dc3399cd99efec48a3a536cc1b219977e65509b82d2815038cd55ad5d532ec3",
-      "confidence": 0.799,
+      "detectedAt": "2026-11-30T20:36:21.000Z",
+      "toolId": "kimi",
+      "toolName": "Kimi",
+      "previousHash": "5a5f54c75b4955e7c8f020e4ac6e3b3ffcf7b0f8bc7c2e1aee92af3439b95ab5",
+      "newHash": "2db585b677cab7dd766b456f0f9e72e5d1d7abdf9b19694311a5c8ec25dff12e",
+      "confidence": 0.845,
       "source": {
         "type": "doc",
-        "url": "https://www.volcengine.com/docs/82379",
+        "url": "https://platform.moonshot.ai/docs",
         "weight": 0.75
       },
-      "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用注意事项 迁移到方舟官方 SD…"
+      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+    },
+    {
+      "detectedAt": "2026-11-30T20:36:21.000Z",
+      "toolId": "glm",
+      "toolName": "GLM",
+      "previousHash": "ec033ffe39ca2176fd45ec6ae7f994e3ddd6442ebadd056ee5038cc2a1cb8720",
+      "newHash": "013a3c6a9a75fc153eb0549fdb89e9ce1a7797f1d1a19fc2d0618f571e0c204c",
+      "confidence": 0.834,
+      "source": {
+        "type": "doc",
+        "url": "https://open.bigmodel.cn/dev/api",
+        "weight": 0.75
+      },
+      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
     }
   ]
 }
