@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:36:21.000Z",
+  "generatedAt": "2026-12-01T12:50:55.675Z",
   "tools": {
     "claude-code": [
       {
@@ -2143,6 +2143,20 @@
           "weight": 0.7
         },
         "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-01T12:50:55.675Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "d33a1a3f223d0893d4f23a2ea611df2249ee91705417346abf1c6b1aededd349",
+        "newHash": "97f6e9002230f359c4cf72b52e8208eb62e11501fdfc9e0305e5f63819544189",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
       }
     ],
     "kiro": [
@@ -3160,6 +3174,20 @@
         "toolName": "Kiro",
         "previousHash": "c79ddc105df2fdc97ce3c629ad7064fc159654297447311764669a53f05a9611",
         "newHash": "e56c3ff9ae580547ef09cf9b31978700e9770f64da1d75553a630cd6389ba79a",
+        "confidence": 0.81,
+        "source": {
+          "type": "doc",
+          "url": "https://kiro.dev/docs",
+          "weight": 0.75
+        },
+        "preview": "Docs - Kiro Skip to main content Get Started Installation Authentication Your first project Models Overview Available models Reasoning effort AWS GovCloud (US) models Features How …"
+      },
+      {
+        "detectedAt": "2026-12-01T12:50:55.675Z",
+        "toolId": "kiro",
+        "toolName": "Kiro",
+        "previousHash": "e56c3ff9ae580547ef09cf9b31978700e9770f64da1d75553a630cd6389ba79a",
+        "newHash": "5f7540aad4c34fcd89c3c6f21bac3575ff2a4360edcd14af31386353c7666707",
         "confidence": 0.81,
         "source": {
           "type": "doc",
@@ -5416,6 +5444,20 @@
         "toolName": "Codex",
         "previousHash": "8b3d06978ad38d7f0d38a9f3d63ec9faf844aae3f3e9b72bf4158bee867c4461",
         "newHash": "7b1d41e9193bc7ec0715be5fcdf50fca7d52d044145b87460af59f5f478ba1b6",
+        "confidence": 0.851,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.openai.com/docs",
+          "weight": 0.85
+        },
+        "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
+      },
+      {
+        "detectedAt": "2026-12-01T12:50:55.675Z",
+        "toolId": "codex",
+        "toolName": "Codex",
+        "previousHash": "7b1d41e9193bc7ec0715be5fcdf50fca7d52d044145b87460af59f5f478ba1b6",
+        "newHash": "8032811744fd1fbbb647e69496b6277965caa2e66adf635bf6bc082e6c705d04",
         "confidence": 0.851,
         "source": {
           "type": "doc",
@@ -20085,6 +20127,20 @@
           "weight": 0.85
         },
         "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
+      },
+      {
+        "detectedAt": "2026-12-01T12:50:55.675Z",
+        "toolId": "gemini-cli",
+        "toolName": "Gemini CLI",
+        "previousHash": "71257b45058feb764a6c92580bb41c7cbc6ee67769e15e62a5f474a55363a04c",
+        "newHash": "85877dbb7697800c9c037576952ea7bf5eca371cf7f51a6cfdaa99d05378f213",
+        "confidence": 0.862,
+        "source": {
+          "type": "doc",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "weight": 0.85
+        },
+        "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
       }
     ],
     "kimi": [
@@ -21312,6 +21368,20 @@
         "toolName": "Kimi",
         "previousHash": "5a5f54c75b4955e7c8f020e4ac6e3b3ffcf7b0f8bc7c2e1aee92af3439b95ab5",
         "newHash": "2db585b677cab7dd766b456f0f9e72e5d1d7abdf9b19694311a5c8ec25dff12e",
+        "confidence": 0.845,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.moonshot.ai/docs",
+          "weight": 0.75
+        },
+        "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      },
+      {
+        "detectedAt": "2026-12-01T12:50:55.675Z",
+        "toolId": "kimi",
+        "toolName": "Kimi",
+        "previousHash": "2db585b677cab7dd766b456f0f9e72e5d1d7abdf9b19694311a5c8ec25dff12e",
+        "newHash": "fcbf274e53ad09d4dceaa36af05c98a7c176f5aea170609096eef2bde181d3a5",
         "confidence": 0.845,
         "source": {
           "type": "doc",
@@ -22785,6 +22855,20 @@
         "previousHash": "ec033ffe39ca2176fd45ec6ae7f994e3ddd6442ebadd056ee5038cc2a1cb8720",
         "newHash": "013a3c6a9a75fc153eb0549fdb89e9ce1a7797f1d1a19fc2d0618f571e0c204c",
         "confidence": 0.834,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-01T12:50:55.675Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "013a3c6a9a75fc153eb0549fdb89e9ce1a7797f1d1a19fc2d0618f571e0c204c",
+        "newHash": "f4703db5c195fc051e68e9ede916947fa504a530c81aeb1ba7a368a40cca3367",
+        "confidence": 0.833,
         "source": {
           "type": "doc",
           "url": "https://open.bigmodel.cn/dev/api",
@@ -26483,6 +26567,20 @@
         "previousHash": "ae0b9338e518ec4886ee20e400563b40c2a6ec275a16a9392552250d7c2bb4ed",
         "newHash": "3dc3399cd99efec48a3a536cc1b219977e65509b82d2815038cd55ad5d532ec3",
         "confidence": 0.799,
+        "source": {
+          "type": "doc",
+          "url": "https://www.volcengine.com/docs/82379",
+          "weight": 0.75
+        },
+        "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用注意事项 迁移到方舟官方 SD…"
+      },
+      {
+        "detectedAt": "2026-12-01T12:50:55.675Z",
+        "toolId": "doubao",
+        "toolName": "Doubao",
+        "previousHash": "3dc3399cd99efec48a3a536cc1b219977e65509b82d2815038cd55ad5d532ec3",
+        "newHash": "d2dee48602840b9ca568430a0cb7677a5133331bdc021c65808b56541d4496c7",
+        "confidence": 0.8,
         "source": {
           "type": "doc",
           "url": "https://www.volcengine.com/docs/82379",
