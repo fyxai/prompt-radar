@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:20:52.545Z",
+  "generatedAt": "2026-12-03T17:36:21.796Z",
   "tools": {
     "claude-code": [
       {
@@ -2164,6 +2164,20 @@
         "toolName": "Claude Code",
         "previousHash": "97f6e9002230f359c4cf72b52e8208eb62e11501fdfc9e0305e5f63819544189",
         "newHash": "2912dcf5d06e8def954b30cab923b602b538879d9731a80aa1ccd712e8e734d5",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-03T17:36:21.796Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "2912dcf5d06e8def954b30cab923b602b538879d9731a80aa1ccd712e8e734d5",
+        "newHash": "2d0875caf316568a7fc5f35d92564251a77fbbd1087e3d72340ed5b37d5dd07b",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -5493,6 +5507,20 @@
           "weight": 0.85
         },
         "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
+      },
+      {
+        "detectedAt": "2026-12-03T17:36:21.796Z",
+        "toolId": "codex",
+        "toolName": "Codex",
+        "previousHash": "202025df4cddd6ec11c048409a5c29882121bb75dea2478581eaa985512911b2",
+        "newHash": "1daf43ce29a892db9457dedc02d631f8ea7130cafdec0fda78c4542bc3017373",
+        "confidence": 0.851,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.openai.com/docs",
+          "weight": 0.85
+        },
+        "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
       }
     ],
     "antigravity": [
@@ -5782,6 +5810,20 @@
         "toolName": "Antigravity",
         "previousHash": "334bb43040988590389fd55e4dfb3cbb3909cdde638de64241e32441174cb312",
         "newHash": "b6158b5aafd00ac8f70d2d97b46c49bcd27223f6b80bdeb58686d0f4ca83eacb",
+        "confidence": 0.543,
+        "source": {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=antigravity+prompt&type=code",
+          "weight": 0.45
+        },
+        "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
+      },
+      {
+        "detectedAt": "2026-12-03T17:36:21.796Z",
+        "toolId": "antigravity",
+        "toolName": "Antigravity",
+        "previousHash": "b6158b5aafd00ac8f70d2d97b46c49bcd27223f6b80bdeb58686d0f4ca83eacb",
+        "newHash": "6a1bc3f97a3042088524bc7d3156d445aace419ea6e7c3f2564ed50e4b12a196",
         "confidence": 0.543,
         "source": {
           "type": "github_search_hint",
@@ -20169,6 +20211,20 @@
           "weight": 0.85
         },
         "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
+      },
+      {
+        "detectedAt": "2026-12-03T17:36:21.796Z",
+        "toolId": "gemini-cli",
+        "toolName": "Gemini CLI",
+        "previousHash": "85877dbb7697800c9c037576952ea7bf5eca371cf7f51a6cfdaa99d05378f213",
+        "newHash": "8dc2e6bba3c63609b326678e0f8d42d31e1cdec50f98809946f235cc11a3c30e",
+        "confidence": 0.862,
+        "source": {
+          "type": "doc",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "weight": 0.85
+        },
+        "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
       }
     ],
     "kimi": [
@@ -21424,6 +21480,20 @@
         "toolName": "Kimi",
         "previousHash": "fcbf274e53ad09d4dceaa36af05c98a7c176f5aea170609096eef2bde181d3a5",
         "newHash": "e4ba0c66beb982da845e6641e3186402e444ab23450f99b58dcbcaa7a909e1d6",
+        "confidence": 0.845,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.moonshot.ai/docs",
+          "weight": 0.75
+        },
+        "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      },
+      {
+        "detectedAt": "2026-12-03T17:36:21.796Z",
+        "toolId": "kimi",
+        "toolName": "Kimi",
+        "previousHash": "e4ba0c66beb982da845e6641e3186402e444ab23450f99b58dcbcaa7a909e1d6",
+        "newHash": "182c940f5769b3a9b02955b8963c7afa6004337b63054fdfc27f80a80e0aa6ef",
         "confidence": 0.845,
         "source": {
           "type": "doc",
@@ -22924,6 +22994,20 @@
         "toolName": "GLM",
         "previousHash": "f4703db5c195fc051e68e9ede916947fa504a530c81aeb1ba7a368a40cca3367",
         "newHash": "71066acef01819ad2bf9318e71d8ad2745a0465b3905d1754fba99b50a506e20",
+        "confidence": 0.833,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-03T17:36:21.796Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "71066acef01819ad2bf9318e71d8ad2745a0465b3905d1754fba99b50a506e20",
+        "newHash": "1021108fef2868ab027fb7c5c171199c75732c5b84b9ea0c0481f9a414da1a53",
         "confidence": 0.833,
         "source": {
           "type": "doc",
