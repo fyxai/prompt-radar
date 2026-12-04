@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:36:21.796Z",
+  "generatedAt": "2026-12-04T10:01:10.400Z",
   "tools": {
     "claude-code": {
       "id": "claude-code",
@@ -8,9 +8,9 @@
         "claude code",
         "claude-code"
       ],
-      "lastCheckedAt": "2026-12-03T17:36:21.796Z",
+      "lastCheckedAt": "2026-12-04T10:01:10.400Z",
       "topCandidate": {
-        "hash": "2d0875caf316568a7fc5f35d92564251a77fbbd1087e3d72340ed5b37d5dd07b",
+        "hash": "4c097c86b79f184d84e7441dcbe61b9fbc3d3693e183ecad9686da1a41efa007",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -31,7 +31,7 @@
           "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
         },
         {
-          "hash": "2d0875caf316568a7fc5f35d92564251a77fbbd1087e3d72340ed5b37d5dd07b",
+          "hash": "4c097c86b79f184d84e7441dcbe61b9fbc3d3693e183ecad9686da1a41efa007",
           "confidence": 0.835,
           "source": {
             "type": "doc",
@@ -41,13 +41,13 @@
           "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
         }
       ],
-      "evidenceHash": "a771b4c536f954f07634f24ef834422fc6ac8913769cdab3010bc7f4e86d98b7",
+      "evidenceHash": "9e45fa298275b5cab8f8f28db45e0ce4db44a77043f2921090a2368a4712b573",
       "failures": [
         {
           "type": "github_file",
           "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/system-prompt.md",
           "error": "HTTP 404",
-          "fetchedAt": "2026-12-03T17:36:21.796Z"
+          "fetchedAt": "2026-12-04T10:01:10.400Z"
         }
       ],
       "fallbackUsed": false
@@ -58,7 +58,7 @@
       "aliases": [
         "kiro"
       ],
-      "lastCheckedAt": "2026-12-03T17:36:21.796Z",
+      "lastCheckedAt": "2026-12-04T10:01:10.400Z",
       "topCandidate": {
         "hash": "5f7540aad4c34fcd89c3c6f21bac3575ff2a4360edcd14af31386353c7666707",
         "confidence": 0.81,
@@ -91,8 +91,8 @@
           "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
         },
         {
-          "hash": "bc1f0534b6deb856e5bd628c8d65ff85596679377560f1d41371382a08229a8f",
-          "confidence": 0.505,
+          "hash": "e08e5f82d066efddff3f7520f658022c5c600626a98da3f66519838ea3ddaf34",
+          "confidence": 0.504,
           "source": {
             "type": "gist",
             "url": "https://gist.github.com/search?q=kiro+prompt",
@@ -101,7 +101,7 @@
           "preview": "Search · kiro prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your se…"
         }
       ],
-      "evidenceHash": "e699d70e8729bd207e30134f5b9a7ff5ee6a10e11360036ec5917b1865179840",
+      "evidenceHash": "0289b58fd5ae5014d6662c453c856ae01dea59726a1901bc5bef02543b5329bd",
       "failures": [],
       "fallbackUsed": false
     },
@@ -112,9 +112,9 @@
         "codex",
         "openai codex"
       ],
-      "lastCheckedAt": "2026-12-03T17:36:21.796Z",
+      "lastCheckedAt": "2026-12-04T10:01:10.400Z",
       "topCandidate": {
-        "hash": "1daf43ce29a892db9457dedc02d631f8ea7130cafdec0fda78c4542bc3017373",
+        "hash": "f0d4981adb9355630d9f060d2d15a597693c2c782e5fb16a8db3e1a501f0f2e6",
         "confidence": 0.851,
         "source": {
           "type": "doc",
@@ -125,7 +125,7 @@
       },
       "evidence": [
         {
-          "hash": "1daf43ce29a892db9457dedc02d631f8ea7130cafdec0fda78c4542bc3017373",
+          "hash": "f0d4981adb9355630d9f060d2d15a597693c2c782e5fb16a8db3e1a501f0f2e6",
           "confidence": 0.851,
           "source": {
             "type": "doc",
@@ -145,8 +145,8 @@
           "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
         },
         {
-          "hash": "0ff8c3cf0f1d9bb5b0a5b720638d14ea80c477d91a8a3c34dac133becff14ddf",
-          "confidence": 0.506,
+          "hash": "d93dc98f528647c6fda682e306f69ff316121e2749a02d735538e225487159ff",
+          "confidence": 0.507,
           "source": {
             "type": "gist",
             "url": "https://gist.github.com/search?q=codex+prompt",
@@ -155,7 +155,7 @@
           "preview": "Search · codex prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your s…"
         }
       ],
-      "evidenceHash": "94bd85671f8f9c6713992b742a477ee13e3a557f0e0576ffbb63743341ad9ea6",
+      "evidenceHash": "af7b64a9eb06f7aa8c8432b628414c865d74836a394278630367d9d23a28c5cf",
       "failures": [],
       "fallbackUsed": false
     },
@@ -165,7 +165,7 @@
       "aliases": [
         "antigravity"
       ],
-      "lastCheckedAt": "2026-12-03T17:36:21.796Z",
+      "lastCheckedAt": "2026-12-04T10:01:10.400Z",
       "topCandidate": {
         "hash": "6a1bc3f97a3042088524bc7d3156d445aace419ea6e7c3f2564ed50e4b12a196",
         "confidence": 0.543,
@@ -188,7 +188,7 @@
           "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
         },
         {
-          "hash": "fb61a2bf81f20a4be67a2f9cacd0dce2dee7b2c28beebb00d900ecb931fda779",
+          "hash": "32540d6a3957c894641fec0a5ccfff4df0b9832595b2562dc5104beaf460b6e3",
           "confidence": 0.504,
           "source": {
             "type": "gist",
@@ -198,13 +198,13 @@
           "preview": "Search · antigravity ai prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refre…"
         }
       ],
-      "evidenceHash": "704de0d4ef17fcde9c0bc3f000d7317f6e06f06dd7c5036faa459eb1c277ed68",
+      "evidenceHash": "0777a42815204402a7b56d578cd223d27eed47549ecca2d50b6729412b42d6a1",
       "failures": [
         {
           "type": "doc",
           "url": "https://antigravity.ai",
           "error": "Content too short after normalization",
-          "fetchedAt": "2026-12-03T17:36:25.120Z"
+          "fetchedAt": "2026-12-04T10:01:13.380Z"
         }
       ],
       "fallbackUsed": false
@@ -216,7 +216,7 @@
         "gemini cli",
         "gemini-cli"
       ],
-      "lastCheckedAt": "2026-12-03T17:36:21.796Z",
+      "lastCheckedAt": "2026-12-04T10:01:10.400Z",
       "topCandidate": {
         "hash": "8dc2e6bba3c63609b326678e0f8d42d31e1cdec50f98809946f235cc11a3c30e",
         "confidence": 0.862,
@@ -249,8 +249,8 @@
           "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
         },
         {
-          "hash": "4102aa8c198c59b836b0a55e2e28d60f3e9ebb8a8c0f01574b795d88e8f56a10",
-          "confidence": 0.503,
+          "hash": "5a3583f4a8d0848c083a3d588b67a612e9ed2f2f065ef706934ff2472c223d0b",
+          "confidence": 0.502,
           "source": {
             "type": "gist",
             "url": "https://gist.github.com/search?q=gemini+cli+prompt",
@@ -259,7 +259,7 @@
           "preview": "Search · gemini cli prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh y…"
         }
       ],
-      "evidenceHash": "a0fde31d6e3fbe048df6b16778e56ff092b5e0d59f6b24a848e3434c2c394f88",
+      "evidenceHash": "77c2afe3f4c291af7fbc88be767f157fcfc5bb6ebdd8ce27249ce4ea1996ea84",
       "failures": [],
       "fallbackUsed": false
     },
@@ -270,9 +270,9 @@
         "kimi",
         "moonshot kimi"
       ],
-      "lastCheckedAt": "2026-12-03T17:36:21.796Z",
+      "lastCheckedAt": "2026-12-04T10:01:10.400Z",
       "topCandidate": {
-        "hash": "182c940f5769b3a9b02955b8963c7afa6004337b63054fdfc27f80a80e0aa6ef",
+        "hash": "697cd018165b63004dca0a93499c14926fd00a247e6d13c2fabbcc5d8195df10",
         "confidence": 0.845,
         "source": {
           "type": "doc",
@@ -283,7 +283,7 @@
       },
       "evidence": [
         {
-          "hash": "182c940f5769b3a9b02955b8963c7afa6004337b63054fdfc27f80a80e0aa6ef",
+          "hash": "697cd018165b63004dca0a93499c14926fd00a247e6d13c2fabbcc5d8195df10",
           "confidence": 0.845,
           "source": {
             "type": "doc",
@@ -303,8 +303,8 @@
           "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
         },
         {
-          "hash": "2ebcd612ab2ea6cf3cb6f5feb2492d70e31387d00164810949d344fd96fe96a7",
-          "confidence": 0.506,
+          "hash": "1f4f737899074385021707ed311c1509058446d7ab6c6d6b6240e68ee0ceb875",
+          "confidence": 0.505,
           "source": {
             "type": "gist",
             "url": "https://gist.github.com/search?q=kimi+prompt",
@@ -313,7 +313,7 @@
           "preview": "Search · kimi prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your se…"
         }
       ],
-      "evidenceHash": "c42eef71ab22d1edaf6d0f77ed338615450275fdf2e7d449df579b4e103c9f00",
+      "evidenceHash": "19849f6f44174b02bc0eaa51571811eff2c639b449a204c9b27d60e08f4d1e9d",
       "failures": [],
       "fallbackUsed": false
     },
@@ -324,9 +324,9 @@
         "glm",
         "chatglm"
       ],
-      "lastCheckedAt": "2026-12-03T17:36:21.796Z",
+      "lastCheckedAt": "2026-12-04T10:01:10.400Z",
       "topCandidate": {
-        "hash": "1021108fef2868ab027fb7c5c171199c75732c5b84b9ea0c0481f9a414da1a53",
+        "hash": "607910adaf404def27f950c11d5cf21afa1b62dec6deda52d20fab4d5181aa86",
         "confidence": 0.833,
         "source": {
           "type": "doc",
@@ -337,7 +337,7 @@
       },
       "evidence": [
         {
-          "hash": "1021108fef2868ab027fb7c5c171199c75732c5b84b9ea0c0481f9a414da1a53",
+          "hash": "607910adaf404def27f950c11d5cf21afa1b62dec6deda52d20fab4d5181aa86",
           "confidence": 0.833,
           "source": {
             "type": "doc",
@@ -357,7 +357,7 @@
           "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
         },
         {
-          "hash": "f0c0093e88ff8601e3bdf0107ef4b411d30fbec52b8ad6fda46d6a732b122042",
+          "hash": "7ab975d31b8a72dd66ba59ba5dea002d780bb69275a43381f350387a3448a7fb",
           "confidence": 0.503,
           "source": {
             "type": "gist",
@@ -367,7 +367,7 @@
           "preview": "Search · chatglm prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your…"
         }
       ],
-      "evidenceHash": "e514c8a98cd71d4cde4953c29403dda825c07361ad9595325947a708d248c7e9",
+      "evidenceHash": "6c21196ef3794ef97e9011e02914d935f93d2ac2e534bc0e54d08ed871ce18d3",
       "failures": [],
       "fallbackUsed": false
     },
@@ -378,9 +378,9 @@
         "doubao",
         "volcengine doubao"
       ],
-      "lastCheckedAt": "2026-12-03T17:36:21.796Z",
+      "lastCheckedAt": "2026-12-04T10:01:10.400Z",
       "topCandidate": {
-        "hash": "bcdc9859c096c821a156941bae8e3d80d0a5a4be82003c17af638c6c0d146986",
+        "hash": "32670832b931055461e01ea3dfea79e39f0016d3eceb9755659cb23c2bb10bd8",
         "confidence": 0.8,
         "source": {
           "type": "doc",
@@ -391,7 +391,7 @@
       },
       "evidence": [
         {
-          "hash": "bcdc9859c096c821a156941bae8e3d80d0a5a4be82003c17af638c6c0d146986",
+          "hash": "32670832b931055461e01ea3dfea79e39f0016d3eceb9755659cb23c2bb10bd8",
           "confidence": 0.8,
           "source": {
             "type": "doc",
@@ -411,7 +411,7 @@
           "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
         },
         {
-          "hash": "56ff219384f7ff55672908861a4f8ec79abdbd5056a9c680001904a4d20e3d49",
+          "hash": "c55cfde73abb583aa53add91f690764dd4cddaf6055ef2c0f86304d1387159bc",
           "confidence": 0.508,
           "source": {
             "type": "gist",
@@ -421,7 +421,7 @@
           "preview": "Search · doubao prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your …"
         }
       ],
-      "evidenceHash": "f7a45213bb687dfd730e89680a639cb422c819c253053144a2d17b8523563770",
+      "evidenceHash": "5acd4d25aa8c55a0d673919140384f34a271a12a2eb2021e870ec7dba91207db",
       "failures": [],
       "fallbackUsed": false
     }
