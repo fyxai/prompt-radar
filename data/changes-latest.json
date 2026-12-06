@@ -1,19 +1,33 @@
 {
-  "generatedAt": "2026-12-06T12:43:22.558Z",
+  "generatedAt": "2026-12-06T22:30:33.432Z",
   "changes": [
     {
-      "detectedAt": "2026-12-06T12:43:22.558Z",
+      "detectedAt": "2026-12-06T22:30:33.432Z",
+      "toolId": "claude-code",
+      "toolName": "Claude Code",
+      "previousHash": "1ad9b07e5bd159007fc9ab6536471170bdeed9a13cac680cd44d77da3792c08d",
+      "newHash": "efc8247548e530c6957a90f5a1f742745625df8fb017d84c1e44039e509c187d",
+      "confidence": 0.835,
+      "source": {
+        "type": "doc",
+        "url": "https://docs.anthropic.com/en/docs/claude-code",
+        "weight": 0.7
+      },
+      "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+    },
+    {
+      "detectedAt": "2026-12-06T22:30:33.432Z",
       "toolId": "doubao",
       "toolName": "Doubao",
-      "previousHash": "81f86a90d641fb2e6629e94c782736722c4b5a77291356970b2954993e3fc944",
-      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-      "confidence": 0.543,
+      "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "newHash": "81f86a90d641fb2e6629e94c782736722c4b5a77291356970b2954993e3fc944",
+      "confidence": 0.8,
       "source": {
-        "type": "github_search_hint",
-        "url": "https://github.com/search?q=doubao+prompt&type=code",
-        "weight": 0.45
+        "type": "doc",
+        "url": "https://www.volcengine.com/docs/82379",
+        "weight": 0.75
       },
-      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
+      "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用注意事项 迁移到方舟官方 SD…"
     }
   ]
 }
