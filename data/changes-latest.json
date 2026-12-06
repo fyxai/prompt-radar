@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T05:02:49.011Z",
+  "generatedAt": "2026-12-06T01:19:22.481Z",
   "changes": [
     {
-      "detectedAt": "2026-12-05T05:02:49.011Z",
+      "detectedAt": "2026-12-06T01:19:22.481Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "777281bb08889a5480b6550d79876981ef3efda9ab34996d47a31b42431a9504",
-      "newHash": "ec0f5df1c6688d459e6294a10ccf3ed1e477617966c2779033d775bdd92f3d1a",
+      "previousHash": "ec0f5df1c6688d459e6294a10ccf3ed1e477617966c2779033d775bdd92f3d1a",
+      "newHash": "1ad9b07e5bd159007fc9ab6536471170bdeed9a13cac680cd44d77da3792c08d",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,25 +16,11 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-05T05:02:49.011Z",
-      "toolId": "codex",
-      "toolName": "Codex",
-      "previousHash": "f61ec3d7de71cc77ce6a9206a3db624773c8bc5dfce2b30848f8d098aff0f876",
-      "newHash": "82b48f6145396aa6e0fbb6b03c99ef2f9681f1138582e38955fcf4d473357116",
-      "confidence": 0.851,
-      "source": {
-        "type": "doc",
-        "url": "https://platform.openai.com/docs",
-        "weight": 0.85
-      },
-      "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
-    },
-    {
-      "detectedAt": "2026-12-05T05:02:49.011Z",
+      "detectedAt": "2026-12-06T01:19:22.481Z",
       "toolId": "kimi",
       "toolName": "Kimi",
-      "previousHash": "922ba47d9b763a8f894d1ca31629c92ac6bd38c8143505866b9109fe11766487",
-      "newHash": "7b48726c31f16826c7ad6832eeec6152f469f7afabddb6b55491f975110720e3",
+      "previousHash": "7b48726c31f16826c7ad6832eeec6152f469f7afabddb6b55491f975110720e3",
+      "newHash": "98a5cc56f7f23d1050f0b93c8051e49554f738c7bba93d2cad8fa65b1ff418a0",
       "confidence": 0.845,
       "source": {
         "type": "doc",
@@ -44,11 +30,11 @@
       "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
     },
     {
-      "detectedAt": "2026-12-05T05:02:49.011Z",
+      "detectedAt": "2026-12-06T01:19:22.481Z",
       "toolId": "glm",
       "toolName": "GLM",
-      "previousHash": "34f0fc229e16d59c4f2b73bd706e9a31bbde34ae19d33574897645681ac09d61",
-      "newHash": "212fc5a0f532f75af1e5a443578542001dab9baec7abf8e7767da23cf3956a07",
+      "previousHash": "212fc5a0f532f75af1e5a443578542001dab9baec7abf8e7767da23cf3956a07",
+      "newHash": "a9b4b4b522b5456acf7b6d217a4f34f84e2b821d4848b9186e853702743d582d",
       "confidence": 0.833,
       "source": {
         "type": "doc",
@@ -58,11 +44,11 @@
       "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
     },
     {
-      "detectedAt": "2026-12-05T05:02:49.011Z",
+      "detectedAt": "2026-12-06T01:19:22.481Z",
       "toolId": "doubao",
       "toolName": "Doubao",
-      "previousHash": "32670832b931055461e01ea3dfea79e39f0016d3eceb9755659cb23c2bb10bd8",
-      "newHash": "29a6cea81c902b16530b8cc786cb92df17ee373f79a757a68a0e7ed72a4b8a8e",
+      "previousHash": "29a6cea81c902b16530b8cc786cb92df17ee373f79a757a68a0e7ed72a4b8a8e",
+      "newHash": "81f86a90d641fb2e6629e94c782736722c4b5a77291356970b2954993e3fc944",
       "confidence": 0.8,
       "source": {
         "type": "doc",

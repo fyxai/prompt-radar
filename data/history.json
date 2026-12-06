@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:02:49.011Z",
+  "generatedAt": "2026-12-06T01:19:22.481Z",
   "tools": {
     "claude-code": [
       {
@@ -2220,6 +2220,20 @@
         "toolName": "Claude Code",
         "previousHash": "777281bb08889a5480b6550d79876981ef3efda9ab34996d47a31b42431a9504",
         "newHash": "ec0f5df1c6688d459e6294a10ccf3ed1e477617966c2779033d775bdd92f3d1a",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-06T01:19:22.481Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "ec0f5df1c6688d459e6294a10ccf3ed1e477617966c2779033d775bdd92f3d1a",
+        "newHash": "1ad9b07e5bd159007fc9ab6536471170bdeed9a13cac680cd44d77da3792c08d",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -21641,6 +21655,20 @@
           "weight": 0.75
         },
         "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      },
+      {
+        "detectedAt": "2026-12-06T01:19:22.481Z",
+        "toolId": "kimi",
+        "toolName": "Kimi",
+        "previousHash": "7b48726c31f16826c7ad6832eeec6152f469f7afabddb6b55491f975110720e3",
+        "newHash": "98a5cc56f7f23d1050f0b93c8051e49554f738c7bba93d2cad8fa65b1ff418a0",
+        "confidence": 0.845,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.moonshot.ai/docs",
+          "weight": 0.75
+        },
+        "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
       }
     ],
     "glm": [
@@ -23190,6 +23218,20 @@
         "toolName": "GLM",
         "previousHash": "34f0fc229e16d59c4f2b73bd706e9a31bbde34ae19d33574897645681ac09d61",
         "newHash": "212fc5a0f532f75af1e5a443578542001dab9baec7abf8e7767da23cf3956a07",
+        "confidence": 0.833,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-06T01:19:22.481Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "212fc5a0f532f75af1e5a443578542001dab9baec7abf8e7767da23cf3956a07",
+        "newHash": "a9b4b4b522b5456acf7b6d217a4f34f84e2b821d4848b9186e853702743d582d",
         "confidence": 0.833,
         "source": {
           "type": "doc",
@@ -26944,6 +26986,20 @@
         "toolName": "Doubao",
         "previousHash": "32670832b931055461e01ea3dfea79e39f0016d3eceb9755659cb23c2bb10bd8",
         "newHash": "29a6cea81c902b16530b8cc786cb92df17ee373f79a757a68a0e7ed72a4b8a8e",
+        "confidence": 0.8,
+        "source": {
+          "type": "doc",
+          "url": "https://www.volcengine.com/docs/82379",
+          "weight": 0.75
+        },
+        "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用注意事项 迁移到方舟官方 SD…"
+      },
+      {
+        "detectedAt": "2026-12-06T01:19:22.481Z",
+        "toolId": "doubao",
+        "toolName": "Doubao",
+        "previousHash": "29a6cea81c902b16530b8cc786cb92df17ee373f79a757a68a0e7ed72a4b8a8e",
+        "newHash": "81f86a90d641fb2e6629e94c782736722c4b5a77291356970b2954993e3fc944",
         "confidence": 0.8,
         "source": {
           "type": "doc",
