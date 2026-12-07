@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:01:10.506Z",
+  "generatedAt": "2026-12-07T21:08:12.676Z",
   "tools": {
     "claude-code": [
       {
@@ -2248,6 +2248,20 @@
         "toolName": "Claude Code",
         "previousHash": "1ad9b07e5bd159007fc9ab6536471170bdeed9a13cac680cd44d77da3792c08d",
         "newHash": "efc8247548e530c6957a90f5a1f742745625df8fb017d84c1e44039e509c187d",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-07T21:08:12.676Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "efc8247548e530c6957a90f5a1f742745625df8fb017d84c1e44039e509c187d",
+        "newHash": "e378ef83deb60c3a11d817ac51f8ad7a5befaed7abb0fce852f6fcd06817447e",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -20351,6 +20365,20 @@
           "weight": 0.85
         },
         "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
+      },
+      {
+        "detectedAt": "2026-12-07T21:08:12.676Z",
+        "toolId": "gemini-cli",
+        "toolName": "Gemini CLI",
+        "previousHash": "325a037d288608d7051446a1d5a0a9707c956ce299285d05e22b65cfa73c8870",
+        "newHash": "3b97c49c39f7c477b3d7b28d35d0b6cd32390a68e1b9fa13ea2455c60f480a4c",
+        "confidence": 0.862,
+        "source": {
+          "type": "doc",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "weight": 0.85
+        },
+        "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
       }
     ],
     "kimi": [
@@ -21676,6 +21704,20 @@
         "toolName": "Kimi",
         "previousHash": "7b48726c31f16826c7ad6832eeec6152f469f7afabddb6b55491f975110720e3",
         "newHash": "98a5cc56f7f23d1050f0b93c8051e49554f738c7bba93d2cad8fa65b1ff418a0",
+        "confidence": 0.845,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.moonshot.ai/docs",
+          "weight": 0.75
+        },
+        "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      },
+      {
+        "detectedAt": "2026-12-07T21:08:12.676Z",
+        "toolId": "kimi",
+        "toolName": "Kimi",
+        "previousHash": "98a5cc56f7f23d1050f0b93c8051e49554f738c7bba93d2cad8fa65b1ff418a0",
+        "newHash": "c626c54573b76ea251256125625b41208832ea224baa8ebe30171dd53dba4fcc",
         "confidence": 0.845,
         "source": {
           "type": "doc",
@@ -23247,6 +23289,20 @@
         "previousHash": "212fc5a0f532f75af1e5a443578542001dab9baec7abf8e7767da23cf3956a07",
         "newHash": "a9b4b4b522b5456acf7b6d217a4f34f84e2b821d4848b9186e853702743d582d",
         "confidence": 0.833,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-07T21:08:12.676Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "a9b4b4b522b5456acf7b6d217a4f34f84e2b821d4848b9186e853702743d582d",
+        "newHash": "25bd34720ba73e34898d2c2385e6254746249e360feac627aba4125bdd6d4ea3",
+        "confidence": 0.834,
         "source": {
           "type": "doc",
           "url": "https://open.bigmodel.cn/dev/api",
