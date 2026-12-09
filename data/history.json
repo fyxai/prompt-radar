@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:44:39.080Z",
+  "generatedAt": "2026-12-09T08:24:36.496Z",
   "tools": {
     "claude-code": [
       {
@@ -2290,6 +2290,20 @@
         "toolName": "Claude Code",
         "previousHash": "dd803dac798d56c6cb337c46590567a69de0c0fa5b560205c23ef02bd9da7c31",
         "newHash": "bbea9885a9e600da6e9b296009b7deb03b3e14810f659802caf59fe2e76021c5",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-09T08:24:36.496Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "bbea9885a9e600da6e9b296009b7deb03b3e14810f659802caf59fe2e76021c5",
+        "newHash": "d4ae31da4f13829ec25e95bef46690c51bcf6f414dc1d46f3e27a6dd79336334",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -21809,6 +21823,20 @@
           "weight": 0.75
         },
         "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      },
+      {
+        "detectedAt": "2026-12-09T08:24:36.496Z",
+        "toolId": "kimi",
+        "toolName": "Kimi",
+        "previousHash": "8b652f725cd462a57316720757f3e91702585b520fd437bf3aeba7033b559492",
+        "newHash": "16588d444030f4e0edc1aa02249e771297ceab5f085ba333c4a01a2e79d787c6",
+        "confidence": 0.845,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.moonshot.ai/docs",
+          "weight": 0.75
+        },
+        "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
       }
     ],
     "glm": [
@@ -23414,6 +23442,20 @@
         "toolName": "GLM",
         "previousHash": "358e56d5bbb24f8451d2dfe45e17829236edd41e683f7629f61e86dea037dfc6",
         "newHash": "55af89d6b93a9799d3b7f89ef57234d72f9b62e4d0206b2b9b4b391d6ca8ed35",
+        "confidence": 0.834,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-09T08:24:36.496Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "55af89d6b93a9799d3b7f89ef57234d72f9b62e4d0206b2b9b4b391d6ca8ed35",
+        "newHash": "dff7c7473b031c5a4477a1ca45988aef36ae5f765416dc546f6e88b451858171",
         "confidence": 0.834,
         "source": {
           "type": "doc",
