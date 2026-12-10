@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:54:28.320Z",
+  "generatedAt": "2026-12-10T19:00:54.089Z",
   "tools": {
     "claude-code": [
       {
@@ -2318,6 +2318,20 @@
         "toolName": "Claude Code",
         "previousHash": "d4ae31da4f13829ec25e95bef46690c51bcf6f414dc1d46f3e27a6dd79336334",
         "newHash": "ae2e05947aca2062c1c8123168a76cf8d4751ac4b529bb1c53c8da7fc5643754",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-10T19:00:54.089Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "ae2e05947aca2062c1c8123168a76cf8d4751ac4b529bb1c53c8da7fc5643754",
+        "newHash": "dd1090361e29667757b983ee820ff5281ff9a51940bb5343c3c47ecdb1004de2",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -23519,6 +23533,20 @@
           "weight": 0.75
         },
         "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-10T19:00:54.089Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "3b93551207169392167f588840b83e4c10aa7c4d55247355284ff5cf3b396335",
+        "newHash": "6eb21f6d6be6c1f16e6e8c9d79d4c3a74036158d1773795aa22edc8b91a95e8a",
+        "confidence": 0.834,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
       }
     ],
     "doubao": [
@@ -27350,6 +27378,20 @@
         "toolName": "Doubao",
         "previousHash": "b452d4b030dd05a2e1910d93da6b481a8182b48091e006968de308f4ab48be19",
         "newHash": "594fedde6652fb0ba7813f6dc84628a0761eb062b0ad12b6704fb53bd680e9ba",
+        "confidence": 0.8,
+        "source": {
+          "type": "doc",
+          "url": "https://www.volcengine.com/docs/82379",
+          "weight": 0.75
+        },
+        "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用注意事项 迁移到方舟官方 SD…"
+      },
+      {
+        "detectedAt": "2026-12-10T19:00:54.089Z",
+        "toolId": "doubao",
+        "toolName": "Doubao",
+        "previousHash": "594fedde6652fb0ba7813f6dc84628a0761eb062b0ad12b6704fb53bd680e9ba",
+        "newHash": "b6f7772b6e0621ad8a1e04de1e456b214d46dbbec7166fe9cf2e5a4ce13eaada",
         "confidence": 0.8,
         "source": {
           "type": "doc",
