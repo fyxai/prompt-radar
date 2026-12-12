@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T09:53:55.549Z",
+  "generatedAt": "2026-12-12T04:42:33.795Z",
   "changes": [
     {
-      "detectedAt": "2026-12-11T09:53:55.549Z",
+      "detectedAt": "2026-12-12T04:42:33.795Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "dd1090361e29667757b983ee820ff5281ff9a51940bb5343c3c47ecdb1004de2",
-      "newHash": "1fb9b5ca66fc41abfc82f4e483809d263b744491fa89385953f71aefb37ac6ee",
+      "previousHash": "1fb9b5ca66fc41abfc82f4e483809d263b744491fa89385953f71aefb37ac6ee",
+      "newHash": "a86dfb97a58e5fe38fd8ef6201c941ae764ec2e5b5d9db67dc7aa9327cbefbc6",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,11 +16,25 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-11T09:53:55.549Z",
+      "detectedAt": "2026-12-12T04:42:33.795Z",
+      "toolId": "kiro",
+      "toolName": "Kiro",
+      "previousHash": "5f7540aad4c34fcd89c3c6f21bac3575ff2a4360edcd14af31386353c7666707",
+      "newHash": "21113811007c29b881f8da142864cdeb93fe81d528edb2513ff17c728b750715",
+      "confidence": 0.81,
+      "source": {
+        "type": "doc",
+        "url": "https://kiro.dev/docs",
+        "weight": 0.75
+      },
+      "preview": "Docs - Kiro Skip to main content Get Started Installation Authentication Your first project Models Overview Available models Reasoning effort AWS GovCloud (US) models Features How …"
+    },
+    {
+      "detectedAt": "2026-12-12T04:42:33.795Z",
       "toolId": "codex",
       "toolName": "Codex",
-      "previousHash": "05c15e3e60aa40231fb1d5cf36699ffae96a59506f7f53819c682107f7fa049a",
-      "newHash": "9d7196daa1c30842e5dca8df380442e8800b5c9362203775fdf375e1e4f7198a",
+      "previousHash": "9d7196daa1c30842e5dca8df380442e8800b5c9362203775fdf375e1e4f7198a",
+      "newHash": "a48788bba459000e019120209665da2afef2c8bcad1dcc5b97e90a91feeb4d64",
       "confidence": 0.851,
       "source": {
         "type": "doc",
@@ -30,11 +44,11 @@
       "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
     },
     {
-      "detectedAt": "2026-12-11T09:53:55.549Z",
+      "detectedAt": "2026-12-12T04:42:33.795Z",
       "toolId": "kimi",
       "toolName": "Kimi",
-      "previousHash": "2ff4d3ef5b5fbae93a27a641ba96b23769683622afaedff628f0cc1e87a2a4c8",
-      "newHash": "0734cd31565109bf230fa32991c83dd43353cf2d12273daa0419178954f80042",
+      "previousHash": "0734cd31565109bf230fa32991c83dd43353cf2d12273daa0419178954f80042",
+      "newHash": "578b75c1b468867430b5db20ab64252f77ece1d16561d52b343163e7f05a2511",
       "confidence": 0.848,
       "source": {
         "type": "doc",
@@ -44,11 +58,11 @@
       "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
     },
     {
-      "detectedAt": "2026-12-11T09:53:55.549Z",
+      "detectedAt": "2026-12-12T04:42:33.795Z",
       "toolId": "glm",
       "toolName": "GLM",
-      "previousHash": "6eb21f6d6be6c1f16e6e8c9d79d4c3a74036158d1773795aa22edc8b91a95e8a",
-      "newHash": "faecdb2c24bef6e78f956fd55e4dcfbe1919a7c4f3ca3077f6f697b4272b6681",
+      "previousHash": "faecdb2c24bef6e78f956fd55e4dcfbe1919a7c4f3ca3077f6f697b4272b6681",
+      "newHash": "807961874a41af3d4d96347c60f8d4f9d633e346ae8420a6863b55856621c9b3",
       "confidence": 0.834,
       "source": {
         "type": "doc",
