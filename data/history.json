@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:10:03.916Z",
+  "generatedAt": "2026-12-15T17:28:35.173Z",
   "tools": {
     "claude-code": [
       {
@@ -2388,6 +2388,20 @@
         "toolName": "Claude Code",
         "previousHash": "9dd19488af50ccdb51ae4138ca1d1c1e516a259034bad8fb5a48ebf6a98ac395",
         "newHash": "7e397799f08e0cdcae1fb7beb5c6104617f91c777b3731b18eabe8b1084350ec",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-15T17:28:35.173Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "7e397799f08e0cdcae1fb7beb5c6104617f91c777b3731b18eabe8b1084350ec",
+        "newHash": "16d2b09d52ce08c690fd9eaf4d61748b6aa47b1611dad27e7410ad814d41293f",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -5850,6 +5864,20 @@
         "toolName": "Codex",
         "previousHash": "a48788bba459000e019120209665da2afef2c8bcad1dcc5b97e90a91feeb4d64",
         "newHash": "214df4a6b64c17b83ac7dfbcd0828800256d4d18afe23dc9868fadac94ab5508",
+        "confidence": 0.851,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.openai.com/docs",
+          "weight": 0.85
+        },
+        "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
+      },
+      {
+        "detectedAt": "2026-12-15T17:28:35.173Z",
+        "toolId": "codex",
+        "toolName": "Codex",
+        "previousHash": "214df4a6b64c17b83ac7dfbcd0828800256d4d18afe23dc9868fadac94ab5508",
+        "newHash": "771044cbc7ef004f92dfd6df3649b75f203eaf4591c7857c61045caba590d5e9",
         "confidence": 0.851,
         "source": {
           "type": "doc",
@@ -20603,6 +20631,20 @@
           "weight": 0.85
         },
         "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
+      },
+      {
+        "detectedAt": "2026-12-15T17:28:35.173Z",
+        "toolId": "gemini-cli",
+        "toolName": "Gemini CLI",
+        "previousHash": "4d68ce969f08b9b46910b99e5742e4a695bf0ecaeae75c36e65ebe4187d9c4ff",
+        "newHash": "509163547da3c8ff9b7c8c27ce22d5c6f36efcea5d1b6c2ad0641862880d42be",
+        "confidence": 0.857,
+        "source": {
+          "type": "doc",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "weight": 0.85
+        },
+        "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
       }
     ],
     "kimi": [
@@ -23764,6 +23806,20 @@
         "toolName": "GLM",
         "previousHash": "fe1a33dd4b0cfc30455b40b30da477afd72a1122214e30200851f7db53922e26",
         "newHash": "5d2915c6c40a5a1d1dcb0bc124ed601dfd8b37460e8b0281d76d60a19a286277",
+        "confidence": 0.834,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-15T17:28:35.173Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "5d2915c6c40a5a1d1dcb0bc124ed601dfd8b37460e8b0281d76d60a19a286277",
+        "newHash": "d11af5c9dc30ea5479f4c638465345de42c91de16e4d3a6a838fa15b71ea466c",
         "confidence": 0.834,
         "source": {
           "type": "doc",
@@ -27637,6 +27693,20 @@
           "weight": 0.75
         },
         "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
+      },
+      {
+        "detectedAt": "2026-12-15T17:28:35.173Z",
+        "toolId": "doubao",
+        "toolName": "Doubao",
+        "previousHash": "2fbe75d5020a1319513b69e4d327da7bf17e78acaf891e0228644e7a1fb79e7f",
+        "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+        "confidence": 0.543,
+        "source": {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=doubao+prompt&type=code",
+          "weight": 0.45
+        },
+        "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
       }
     ]
   }
