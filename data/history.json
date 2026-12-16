@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:28:35.173Z",
+  "generatedAt": "2026-12-16T09:00:40.830Z",
   "tools": {
     "claude-code": [
       {
@@ -2402,6 +2402,20 @@
         "toolName": "Claude Code",
         "previousHash": "7e397799f08e0cdcae1fb7beb5c6104617f91c777b3731b18eabe8b1084350ec",
         "newHash": "16d2b09d52ce08c690fd9eaf4d61748b6aa47b1611dad27e7410ad814d41293f",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-16T09:00:40.830Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "16d2b09d52ce08c690fd9eaf4d61748b6aa47b1611dad27e7410ad814d41293f",
+        "newHash": "be6320799cd33cc2caffb95494af1696233212a53f3c50f0cbb5d9b00363fab7",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -5878,6 +5892,20 @@
         "toolName": "Codex",
         "previousHash": "214df4a6b64c17b83ac7dfbcd0828800256d4d18afe23dc9868fadac94ab5508",
         "newHash": "771044cbc7ef004f92dfd6df3649b75f203eaf4591c7857c61045caba590d5e9",
+        "confidence": 0.851,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.openai.com/docs",
+          "weight": 0.85
+        },
+        "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
+      },
+      {
+        "detectedAt": "2026-12-16T09:00:40.830Z",
+        "toolId": "codex",
+        "toolName": "Codex",
+        "previousHash": "771044cbc7ef004f92dfd6df3649b75f203eaf4591c7857c61045caba590d5e9",
+        "newHash": "05c3db5f723de80a9815626ec60a0b130ffff3e305d0127c28acbdbced09d1ea",
         "confidence": 0.851,
         "source": {
           "type": "doc",
@@ -20645,6 +20673,20 @@
           "weight": 0.85
         },
         "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
+      },
+      {
+        "detectedAt": "2026-12-16T09:00:40.830Z",
+        "toolId": "gemini-cli",
+        "toolName": "Gemini CLI",
+        "previousHash": "509163547da3c8ff9b7c8c27ce22d5c6f36efcea5d1b6c2ad0641862880d42be",
+        "newHash": "81f0777a3e347c0d7fc5266eb4e17285ccafa503ef1a814b89fc16a23c2f7d30",
+        "confidence": 0.857,
+        "source": {
+          "type": "doc",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "weight": 0.85
+        },
+        "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
       }
     ],
     "kimi": [
@@ -22096,6 +22138,20 @@
         "toolName": "Kimi",
         "previousHash": "abf60357fe82b3aed4d6ac7838977d25157a6a5a2e79f1e414f7f56a5b587d0f",
         "newHash": "25cb9d4668bb5da1a4bfbbd465d17373367de856913592a3b5952c48a9eab3bc",
+        "confidence": 0.848,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.moonshot.ai/docs",
+          "weight": 0.75
+        },
+        "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      },
+      {
+        "detectedAt": "2026-12-16T09:00:40.830Z",
+        "toolId": "kimi",
+        "toolName": "Kimi",
+        "previousHash": "25cb9d4668bb5da1a4bfbbd465d17373367de856913592a3b5952c48a9eab3bc",
+        "newHash": "207d7f445155b09c33f7419e3ee7b02c45856a6960d05c1dedaac8847c53a01e",
         "confidence": 0.848,
         "source": {
           "type": "doc",
@@ -23820,6 +23876,20 @@
         "toolName": "GLM",
         "previousHash": "5d2915c6c40a5a1d1dcb0bc124ed601dfd8b37460e8b0281d76d60a19a286277",
         "newHash": "d11af5c9dc30ea5479f4c638465345de42c91de16e4d3a6a838fa15b71ea466c",
+        "confidence": 0.834,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-16T09:00:40.830Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "d11af5c9dc30ea5479f4c638465345de42c91de16e4d3a6a838fa15b71ea466c",
+        "newHash": "7ae990ea9660176759ff9692943b54020811dbb4abdf846c004ea6f72d648588",
         "confidence": 0.834,
         "source": {
           "type": "doc",
