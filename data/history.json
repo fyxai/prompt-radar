@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:31:47.619Z",
+  "generatedAt": "2026-12-17T03:49:03.657Z",
   "tools": {
     "claude-code": [
       {
@@ -2430,6 +2430,20 @@
         "toolName": "Claude Code",
         "previousHash": "be6320799cd33cc2caffb95494af1696233212a53f3c50f0cbb5d9b00363fab7",
         "newHash": "e11c399aacc3b2e8c82b2827bf20475dc6adbbcef00818ad58bf435bc32a5397",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-17T03:49:03.657Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "e11c399aacc3b2e8c82b2827bf20475dc6adbbcef00818ad58bf435bc32a5397",
+        "newHash": "3dbb5977369607df2bfc88c7668d86ddfdf21d5d9efbb0f085641b05f3d050c0",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -5920,6 +5934,20 @@
         "toolName": "Codex",
         "previousHash": "771044cbc7ef004f92dfd6df3649b75f203eaf4591c7857c61045caba590d5e9",
         "newHash": "05c3db5f723de80a9815626ec60a0b130ffff3e305d0127c28acbdbced09d1ea",
+        "confidence": 0.851,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.openai.com/docs",
+          "weight": 0.85
+        },
+        "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
+      },
+      {
+        "detectedAt": "2026-12-17T03:49:03.657Z",
+        "toolId": "codex",
+        "toolName": "Codex",
+        "previousHash": "05c3db5f723de80a9815626ec60a0b130ffff3e305d0127c28acbdbced09d1ea",
+        "newHash": "29a2ce5ad7f52595dd8f49c110ddb815b477e0701e420a3c9e7fdff79b4dce77",
         "confidence": 0.851,
         "source": {
           "type": "doc",
@@ -20715,6 +20743,20 @@
           "weight": 0.85
         },
         "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
+      },
+      {
+        "detectedAt": "2026-12-17T03:49:03.657Z",
+        "toolId": "gemini-cli",
+        "toolName": "Gemini CLI",
+        "previousHash": "1976c673fd1801cb1f12da64109cfcdcfc25bd8efc7ad9e68c390ef275874b91",
+        "newHash": "905eb3c7714e880968934e19babb0c812a2ac6d996035abf2593cfb2e837e530",
+        "confidence": 0.858,
+        "source": {
+          "type": "doc",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "weight": 0.85
+        },
+        "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
       }
     ],
     "kimi": [
@@ -27847,6 +27889,20 @@
           "weight": 0.75
         },
         "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
+      },
+      {
+        "detectedAt": "2026-12-17T03:49:03.657Z",
+        "toolId": "doubao",
+        "toolName": "Doubao",
+        "previousHash": "6dd706b08535537e1240465327b5bb9131eaaad7ef7544aad27f352037401b48",
+        "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+        "confidence": 0.543,
+        "source": {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=doubao+prompt&type=code",
+          "weight": 0.45
+        },
+        "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
       }
     ]
   }
