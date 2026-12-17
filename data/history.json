@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:49:03.657Z",
+  "generatedAt": "2026-12-17T10:40:19.742Z",
   "tools": {
     "claude-code": [
       {
@@ -2444,6 +2444,20 @@
         "toolName": "Claude Code",
         "previousHash": "e11c399aacc3b2e8c82b2827bf20475dc6adbbcef00818ad58bf435bc32a5397",
         "newHash": "3dbb5977369607df2bfc88c7668d86ddfdf21d5d9efbb0f085641b05f3d050c0",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-17T10:40:19.742Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "3dbb5977369607df2bfc88c7668d86ddfdf21d5d9efbb0f085641b05f3d050c0",
+        "newHash": "bce3055e5a9fd745c0cee24be206eb454974f9bf9a697d29473756c28a9ba26e",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -27903,6 +27917,20 @@
           "weight": 0.45
         },
         "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
+      },
+      {
+        "detectedAt": "2026-12-17T10:40:19.742Z",
+        "toolId": "doubao",
+        "toolName": "Doubao",
+        "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+        "newHash": "6dd706b08535537e1240465327b5bb9131eaaad7ef7544aad27f352037401b48",
+        "confidence": 0.798,
+        "source": {
+          "type": "doc",
+          "url": "https://www.volcengine.com/docs/82379",
+          "weight": 0.75
+        },
+        "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
       }
     ]
   }
