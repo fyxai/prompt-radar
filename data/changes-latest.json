@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T10:40:19.742Z",
+  "generatedAt": "2026-12-17T17:24:44.777Z",
   "changes": [
     {
-      "detectedAt": "2026-12-17T10:40:19.742Z",
+      "detectedAt": "2026-12-17T17:24:44.777Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "3dbb5977369607df2bfc88c7668d86ddfdf21d5d9efbb0f085641b05f3d050c0",
-      "newHash": "bce3055e5a9fd745c0cee24be206eb454974f9bf9a697d29473756c28a9ba26e",
+      "previousHash": "bce3055e5a9fd745c0cee24be206eb454974f9bf9a697d29473756c28a9ba26e",
+      "newHash": "07e7410befe6d65abd0db4a093133632651579f812c1b4d1437b8728a1490138",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,18 +16,32 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-17T10:40:19.742Z",
-      "toolId": "doubao",
-      "toolName": "Doubao",
-      "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-      "newHash": "6dd706b08535537e1240465327b5bb9131eaaad7ef7544aad27f352037401b48",
-      "confidence": 0.798,
+      "detectedAt": "2026-12-17T17:24:44.777Z",
+      "toolId": "codex",
+      "toolName": "Codex",
+      "previousHash": "29a2ce5ad7f52595dd8f49c110ddb815b477e0701e420a3c9e7fdff79b4dce77",
+      "newHash": "c0ae466e1e322d38bd30d5f07f199ddcbc97f63c117209494a60a9a31f22bd17",
+      "confidence": 0.851,
       "source": {
         "type": "doc",
-        "url": "https://www.volcengine.com/docs/82379",
-        "weight": 0.75
+        "url": "https://platform.openai.com/docs",
+        "weight": 0.85
       },
-      "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
+      "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
+    },
+    {
+      "detectedAt": "2026-12-17T17:24:44.777Z",
+      "toolId": "doubao",
+      "toolName": "Doubao",
+      "previousHash": "6dd706b08535537e1240465327b5bb9131eaaad7ef7544aad27f352037401b48",
+      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "confidence": 0.543,
+      "source": {
+        "type": "github_search_hint",
+        "url": "https://github.com/search?q=doubao+prompt&type=code",
+        "weight": 0.45
+      },
+      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
     }
   ]
 }
