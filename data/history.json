@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:15:07.265Z",
+  "generatedAt": "2026-12-18T03:02:48.641Z",
   "tools": {
     "claude-code": [
       {
@@ -2486,6 +2486,20 @@
         "toolName": "Claude Code",
         "previousHash": "07e7410befe6d65abd0db4a093133632651579f812c1b4d1437b8728a1490138",
         "newHash": "a0479960c869f57af45bb62328607335a0e8473c164511ca32fb2fa9657b5e2e",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-18T03:02:48.641Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "a0479960c869f57af45bb62328607335a0e8473c164511ca32fb2fa9657b5e2e",
+        "newHash": "1f7434e802b0c6d9203fe05eab9ff1b17ac0ac27f339578794b1f1916e24c689",
         "confidence": 0.835,
         "source": {
           "type": "doc",

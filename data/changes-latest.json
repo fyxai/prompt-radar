@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T23:15:07.265Z",
+  "generatedAt": "2026-12-18T03:02:48.641Z",
   "changes": [
     {
-      "detectedAt": "2026-12-17T23:15:07.265Z",
+      "detectedAt": "2026-12-18T03:02:48.641Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "07e7410befe6d65abd0db4a093133632651579f812c1b4d1437b8728a1490138",
-      "newHash": "a0479960c869f57af45bb62328607335a0e8473c164511ca32fb2fa9657b5e2e",
+      "previousHash": "a0479960c869f57af45bb62328607335a0e8473c164511ca32fb2fa9657b5e2e",
+      "newHash": "1f7434e802b0c6d9203fe05eab9ff1b17ac0ac27f339578794b1f1916e24c689",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -14,90 +14,6 @@
         "weight": 0.7
       },
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
-    },
-    {
-      "detectedAt": "2026-12-17T23:15:07.265Z",
-      "toolId": "kiro",
-      "toolName": "Kiro",
-      "previousHash": "21113811007c29b881f8da142864cdeb93fe81d528edb2513ff17c728b750715",
-      "newHash": "851b0abd260d5021350e96b5cdf11527256d1603acc7c10e7c10b329db2859a4",
-      "confidence": 0.81,
-      "source": {
-        "type": "doc",
-        "url": "https://kiro.dev/docs",
-        "weight": 0.75
-      },
-      "preview": "Docs - Kiro Skip to main content Get Started Installation Authentication Your first project Models Overview Available models Reasoning effort AWS GovCloud (US) models Features How …"
-    },
-    {
-      "detectedAt": "2026-12-17T23:15:07.265Z",
-      "toolId": "codex",
-      "toolName": "Codex",
-      "previousHash": "c0ae466e1e322d38bd30d5f07f199ddcbc97f63c117209494a60a9a31f22bd17",
-      "newHash": "acb7408b61a445f26e5181f267493e1d89bcb498c0a46e7f5a8860ed98e65c57",
-      "confidence": 0.851,
-      "source": {
-        "type": "doc",
-        "url": "https://platform.openai.com/docs",
-        "weight": 0.85
-      },
-      "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
-    },
-    {
-      "detectedAt": "2026-12-17T23:15:07.265Z",
-      "toolId": "gemini-cli",
-      "toolName": "Gemini CLI",
-      "previousHash": "905eb3c7714e880968934e19babb0c812a2ac6d996035abf2593cfb2e837e530",
-      "newHash": "0f9e805f5c53bef87f47bf8117cd2b457d91f1ad1b3e16b0a0e04e85541d9b09",
-      "confidence": 0.858,
-      "source": {
-        "type": "doc",
-        "url": "https://ai.google.dev/gemini-api/docs",
-        "weight": 0.85
-      },
-      "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
-    },
-    {
-      "detectedAt": "2026-12-17T23:15:07.265Z",
-      "toolId": "kimi",
-      "toolName": "Kimi",
-      "previousHash": "a8f7877b1fd9fc8e225a6a598abc605649e637b2456608a1f4cbdcdee4eeeb01",
-      "newHash": "2a842daff44a58d349ce63c88eebc38f57c13b74c529b737bc262584b5d16fab",
-      "confidence": 0.848,
-      "source": {
-        "type": "doc",
-        "url": "https://platform.moonshot.ai/docs",
-        "weight": 0.75
-      },
-      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
-    },
-    {
-      "detectedAt": "2026-12-17T23:15:07.265Z",
-      "toolId": "glm",
-      "toolName": "GLM",
-      "previousHash": "568affbf9b7c5702480b3e2c3eadba435af91c736d3bb4c6099cc1a89ca5aa28",
-      "newHash": "b73435d4e202e2ba2b997fe057af69094e66d0c60f827ff7fe057d2b7dc206e5",
-      "confidence": 0.834,
-      "source": {
-        "type": "doc",
-        "url": "https://open.bigmodel.cn/dev/api",
-        "weight": 0.75
-      },
-      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
-    },
-    {
-      "detectedAt": "2026-12-17T23:15:07.265Z",
-      "toolId": "doubao",
-      "toolName": "Doubao",
-      "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-      "newHash": "6dd706b08535537e1240465327b5bb9131eaaad7ef7544aad27f352037401b48",
-      "confidence": 0.798,
-      "source": {
-        "type": "doc",
-        "url": "https://www.volcengine.com/docs/82379",
-        "weight": 0.75
-      },
-      "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
     }
   ]
 }
