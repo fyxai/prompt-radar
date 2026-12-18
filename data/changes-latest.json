@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T10:09:48.008Z",
+  "generatedAt": "2026-12-18T17:02:15.490Z",
   "changes": [
     {
-      "detectedAt": "2026-12-18T10:09:48.008Z",
+      "detectedAt": "2026-12-18T17:02:15.490Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "1f7434e802b0c6d9203fe05eab9ff1b17ac0ac27f339578794b1f1916e24c689",
-      "newHash": "8b0a1acf1a49cb7417935ee004760a78ff0c2497195317e0a37e6c322a6c2a86",
+      "previousHash": "8b0a1acf1a49cb7417935ee004760a78ff0c2497195317e0a37e6c322a6c2a86",
+      "newHash": "f22d92a9325be9b6e5cd52c01640f748b7d55757c4d4b1832d0252faa887728e",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,46 +16,18 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-18T10:09:48.008Z",
-      "toolId": "kimi",
-      "toolName": "Kimi",
-      "previousHash": "2a842daff44a58d349ce63c88eebc38f57c13b74c529b737bc262584b5d16fab",
-      "newHash": "73d49b2f241456198326d7ce3b35cf055ff85dbf19fa468537bf63698f5708e6",
-      "confidence": 0.848,
+      "detectedAt": "2026-12-18T17:02:15.490Z",
+      "toolId": "gemini-cli",
+      "toolName": "Gemini CLI",
+      "previousHash": "0f9e805f5c53bef87f47bf8117cd2b457d91f1ad1b3e16b0a0e04e85541d9b09",
+      "newHash": "496d448e42989c8a60e66a7ccac5c783c3e4cffb7f939fe0db81583d3c3f3186",
+      "confidence": 0.858,
       "source": {
         "type": "doc",
-        "url": "https://platform.moonshot.ai/docs",
-        "weight": 0.75
+        "url": "https://ai.google.dev/gemini-api/docs",
+        "weight": 0.85
       },
-      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
-    },
-    {
-      "detectedAt": "2026-12-18T10:09:48.008Z",
-      "toolId": "glm",
-      "toolName": "GLM",
-      "previousHash": "b73435d4e202e2ba2b997fe057af69094e66d0c60f827ff7fe057d2b7dc206e5",
-      "newHash": "f2547038ece381778d60b0b444990639a5ab6ab95e0a5499173f8cc50499f09f",
-      "confidence": 0.834,
-      "source": {
-        "type": "doc",
-        "url": "https://open.bigmodel.cn/dev/api",
-        "weight": 0.75
-      },
-      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
-    },
-    {
-      "detectedAt": "2026-12-18T10:09:48.008Z",
-      "toolId": "doubao",
-      "toolName": "Doubao",
-      "previousHash": "6dd706b08535537e1240465327b5bb9131eaaad7ef7544aad27f352037401b48",
-      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-      "confidence": 0.543,
-      "source": {
-        "type": "github_search_hint",
-        "url": "https://github.com/search?q=doubao+prompt&type=code",
-        "weight": 0.45
-      },
-      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
+      "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
     }
   ]
 }

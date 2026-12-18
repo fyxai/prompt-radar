@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:09:48.008Z",
+  "generatedAt": "2026-12-18T17:02:15.490Z",
   "tools": {
     "claude-code": [
       {
@@ -2514,6 +2514,20 @@
         "toolName": "Claude Code",
         "previousHash": "1f7434e802b0c6d9203fe05eab9ff1b17ac0ac27f339578794b1f1916e24c689",
         "newHash": "8b0a1acf1a49cb7417935ee004760a78ff0c2497195317e0a37e6c322a6c2a86",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-18T17:02:15.490Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "8b0a1acf1a49cb7417935ee004760a78ff0c2497195317e0a37e6c322a6c2a86",
+        "newHash": "f22d92a9325be9b6e5cd52c01640f748b7d55757c4d4b1832d0252faa887728e",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -20876,6 +20890,20 @@
         "toolName": "Gemini CLI",
         "previousHash": "905eb3c7714e880968934e19babb0c812a2ac6d996035abf2593cfb2e837e530",
         "newHash": "0f9e805f5c53bef87f47bf8117cd2b457d91f1ad1b3e16b0a0e04e85541d9b09",
+        "confidence": 0.858,
+        "source": {
+          "type": "doc",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "weight": 0.85
+        },
+        "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
+      },
+      {
+        "detectedAt": "2026-12-18T17:02:15.490Z",
+        "toolId": "gemini-cli",
+        "toolName": "Gemini CLI",
+        "previousHash": "0f9e805f5c53bef87f47bf8117cd2b457d91f1ad1b3e16b0a0e04e85541d9b09",
+        "newHash": "496d448e42989c8a60e66a7ccac5c783c3e4cffb7f939fe0db81583d3c3f3186",
         "confidence": 0.858,
         "source": {
           "type": "doc",
