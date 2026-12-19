@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T02:58:26.500Z",
+  "generatedAt": "2026-12-19T09:43:50.976Z",
   "changes": [
     {
-      "detectedAt": "2026-12-19T02:58:26.500Z",
+      "detectedAt": "2026-12-19T09:43:50.976Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "96aa884ea726ee5dbd4502c4659a9d66127724cb300a6b21c24f5cacda0a24cf",
-      "newHash": "a8c695e3ddba889f9364795e5b98fd94a1637ee61a1db9295321497f7f4866b4",
+      "previousHash": "a8c695e3ddba889f9364795e5b98fd94a1637ee61a1db9295321497f7f4866b4",
+      "newHash": "a2b2c01dacb40e3f9ca40845442ad32145102afa98afb995bda0ce13c3d721c8",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -14,34 +14,6 @@
         "weight": 0.7
       },
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
-    },
-    {
-      "detectedAt": "2026-12-19T02:58:26.500Z",
-      "toolId": "gemini-cli",
-      "toolName": "Gemini CLI",
-      "previousHash": "893b706b81db6edfea3216a9a75a4a53fd6495424dc2f324a4cbc9b6fe9120f2",
-      "newHash": "06d05c0de48a24f14b1ffff535177257955e6ac1a99f8d724c620865d610439e",
-      "confidence": 0.858,
-      "source": {
-        "type": "doc",
-        "url": "https://ai.google.dev/gemini-api/docs",
-        "weight": 0.85
-      },
-      "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
-    },
-    {
-      "detectedAt": "2026-12-19T02:58:26.500Z",
-      "toolId": "doubao",
-      "toolName": "Doubao",
-      "previousHash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
-      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-      "confidence": 0.543,
-      "source": {
-        "type": "github_search_hint",
-        "url": "https://github.com/search?q=doubao+prompt&type=code",
-        "weight": 0.45
-      },
-      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
     }
   ]
 }
