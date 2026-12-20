@@ -1,75 +1,19 @@
 {
-  "generatedAt": "2026-12-19T22:38:10.550Z",
+  "generatedAt": "2026-12-20T02:43:34.077Z",
   "changes": [
     {
-      "detectedAt": "2026-12-19T22:38:10.550Z",
-      "toolId": "claude-code",
-      "toolName": "Claude Code",
-      "previousHash": "ed7355d7524083865bcd1f2a4daa427f601cb428b84e75c279239e7ded2aea8e",
-      "newHash": "a25d6d1efc2a822d68d76d79e1b8dcfd552d275776f056e48fb5a4f9a35ce5f0",
-      "confidence": 0.835,
-      "source": {
-        "type": "doc",
-        "url": "https://docs.anthropic.com/en/docs/claude-code",
-        "weight": 0.7
-      },
-      "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
-    },
-    {
-      "detectedAt": "2026-12-19T22:38:10.550Z",
-      "toolId": "gemini-cli",
-      "toolName": "Gemini CLI",
-      "previousHash": "ea362a9cae14b93f3ef9775a10765b002f1f45b14f193747131396be3d158e90",
-      "newHash": "06d05c0de48a24f14b1ffff535177257955e6ac1a99f8d724c620865d610439e",
-      "confidence": 0.858,
-      "source": {
-        "type": "doc",
-        "url": "https://ai.google.dev/gemini-api/docs",
-        "weight": 0.85
-      },
-      "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
-    },
-    {
-      "detectedAt": "2026-12-19T22:38:10.550Z",
-      "toolId": "kimi",
-      "toolName": "Kimi",
-      "previousHash": "043025354f22492c6a1c830f39118a3f64f4746916943606799e607a976e56ad",
-      "newHash": "d183ea332bbc58e2364f8997bcefc7169712e0d5c94dbbe5fdc4931250b2c304",
-      "confidence": 0.848,
-      "source": {
-        "type": "doc",
-        "url": "https://platform.moonshot.ai/docs",
-        "weight": 0.75
-      },
-      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
-    },
-    {
-      "detectedAt": "2026-12-19T22:38:10.550Z",
-      "toolId": "glm",
-      "toolName": "GLM",
-      "previousHash": "a2f6a87d0e3677b24b41aa93acc6a83de8615d98d4752388ada293336030139b",
-      "newHash": "4394f4ffce804b2d78daf97e6f7959b8c5221e04ca66c7d5cb48ee012bf95053",
-      "confidence": 0.834,
-      "source": {
-        "type": "doc",
-        "url": "https://open.bigmodel.cn/dev/api",
-        "weight": 0.75
-      },
-      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
-    },
-    {
-      "detectedAt": "2026-12-19T22:38:10.550Z",
+      "detectedAt": "2026-12-20T02:43:34.077Z",
       "toolId": "doubao",
       "toolName": "Doubao",
-      "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-      "newHash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
-      "confidence": 0.798,
+      "previousHash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
+      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "confidence": 0.543,
       "source": {
-        "type": "doc",
-        "url": "https://www.volcengine.com/docs/82379",
-        "weight": 0.75
+        "type": "github_search_hint",
+        "url": "https://github.com/search?q=doubao+prompt&type=code",
+        "weight": 0.45
       },
-      "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
+      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
     }
   ]
 }
