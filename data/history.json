@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:19:30.640Z",
+  "generatedAt": "2026-12-21T20:32:03.146Z",
   "tools": {
     "claude-code": [
       {
@@ -2612,6 +2612,20 @@
         "toolName": "Claude Code",
         "previousHash": "a25d6d1efc2a822d68d76d79e1b8dcfd552d275776f056e48fb5a4f9a35ce5f0",
         "newHash": "9427ae150d87ee10353f230847ef99d9b5586300137c17b4e257954653e5c170",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-21T20:32:03.146Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "9427ae150d87ee10353f230847ef99d9b5586300137c17b4e257954653e5c170",
+        "newHash": "500fcecbb8d0bec9fa05fe019998765f992d056f6e580c876c3a7ef7c110f0a1",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -6173,6 +6187,20 @@
         "previousHash": "acb7408b61a445f26e5181f267493e1d89bcb498c0a46e7f5a8860ed98e65c57",
         "newHash": "895465cf84a872ac48fcca6b0dd7fcf7249313ec8fcee5fd786ef581d53505d7",
         "confidence": 0.851,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.openai.com/docs",
+          "weight": 0.85
+        },
+        "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
+      },
+      {
+        "detectedAt": "2026-12-21T20:32:03.146Z",
+        "toolId": "codex",
+        "toolName": "Codex",
+        "previousHash": "895465cf84a872ac48fcca6b0dd7fcf7249313ec8fcee5fd786ef581d53505d7",
+        "newHash": "4e8ccb2cc8c179b226b9c117d680c910f5b6ef03ec540a20344d21bd5ee9694e",
+        "confidence": 0.86,
         "source": {
           "type": "doc",
           "url": "https://platform.openai.com/docs",
@@ -22621,6 +22649,20 @@
           "weight": 0.75
         },
         "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      },
+      {
+        "detectedAt": "2026-12-21T20:32:03.146Z",
+        "toolId": "kimi",
+        "toolName": "Kimi",
+        "previousHash": "c2a651811224dac0513054fc108f53850f23c02c4e8b7c6785c1ba2bbf1473b4",
+        "newHash": "0c48776ced75f0aebe4fd23794be02edd49b8080619df2e2e7bd932d87f4cb08",
+        "confidence": 0.848,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.moonshot.ai/docs",
+          "weight": 0.75
+        },
+        "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
       }
     ],
     "glm": [
@@ -24436,6 +24478,20 @@
         "toolName": "GLM",
         "previousHash": "4394f4ffce804b2d78daf97e6f7959b8c5221e04ca66c7d5cb48ee012bf95053",
         "newHash": "b5aff4d485449293fb6dbf906d8b82cc719b009f01b418726fff779c18ae83cc",
+        "confidence": 0.834,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-21T20:32:03.146Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "b5aff4d485449293fb6dbf906d8b82cc719b009f01b418726fff779c18ae83cc",
+        "newHash": "4edb7902da4cc861f7296b34c84162038a1f2a4e4f1168fa080e495914876f9a",
         "confidence": 0.834,
         "source": {
           "type": "doc",
