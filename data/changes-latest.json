@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T20:32:03.146Z",
+  "generatedAt": "2026-12-22T04:45:12.185Z",
   "changes": [
     {
-      "detectedAt": "2026-12-21T20:32:03.146Z",
+      "detectedAt": "2026-12-22T04:45:12.185Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "9427ae150d87ee10353f230847ef99d9b5586300137c17b4e257954653e5c170",
-      "newHash": "500fcecbb8d0bec9fa05fe019998765f992d056f6e580c876c3a7ef7c110f0a1",
+      "previousHash": "500fcecbb8d0bec9fa05fe019998765f992d056f6e580c876c3a7ef7c110f0a1",
+      "newHash": "6bd01281c4418cf9c6751b14f6ab263111e1df5a4cccc06a9ed30644ad2b0f50",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,25 +16,25 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-21T20:32:03.146Z",
-      "toolId": "codex",
-      "toolName": "Codex",
-      "previousHash": "895465cf84a872ac48fcca6b0dd7fcf7249313ec8fcee5fd786ef581d53505d7",
-      "newHash": "4e8ccb2cc8c179b226b9c117d680c910f5b6ef03ec540a20344d21bd5ee9694e",
-      "confidence": 0.86,
+      "detectedAt": "2026-12-22T04:45:12.185Z",
+      "toolId": "kiro",
+      "toolName": "Kiro",
+      "previousHash": "851b0abd260d5021350e96b5cdf11527256d1603acc7c10e7c10b329db2859a4",
+      "newHash": "78ce6a5e2068de3bea1d198933e3206c8c986ecec98f92b63ffd59e5a9c10715",
+      "confidence": 0.811,
       "source": {
         "type": "doc",
-        "url": "https://platform.openai.com/docs",
-        "weight": 0.85
+        "url": "https://kiro.dev/docs",
+        "weight": 0.75
       },
-      "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
+      "preview": "Docs - Kiro Skip to main content Get Started Installation Authentication Your first project Models Overview Available models Reasoning effort AWS GovCloud (US) models Features How …"
     },
     {
-      "detectedAt": "2026-12-21T20:32:03.146Z",
+      "detectedAt": "2026-12-22T04:45:12.185Z",
       "toolId": "kimi",
       "toolName": "Kimi",
-      "previousHash": "c2a651811224dac0513054fc108f53850f23c02c4e8b7c6785c1ba2bbf1473b4",
-      "newHash": "0c48776ced75f0aebe4fd23794be02edd49b8080619df2e2e7bd932d87f4cb08",
+      "previousHash": "0c48776ced75f0aebe4fd23794be02edd49b8080619df2e2e7bd932d87f4cb08",
+      "newHash": "3766e10e44e7ae9c2d5d489534ab7a53627f41a805051b20825ea1853e23c113",
       "confidence": 0.848,
       "source": {
         "type": "doc",
@@ -44,18 +44,18 @@
       "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
     },
     {
-      "detectedAt": "2026-12-21T20:32:03.146Z",
-      "toolId": "glm",
-      "toolName": "GLM",
-      "previousHash": "b5aff4d485449293fb6dbf906d8b82cc719b009f01b418726fff779c18ae83cc",
-      "newHash": "4edb7902da4cc861f7296b34c84162038a1f2a4e4f1168fa080e495914876f9a",
-      "confidence": 0.834,
+      "detectedAt": "2026-12-22T04:45:12.185Z",
+      "toolId": "doubao",
+      "toolName": "Doubao",
+      "previousHash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
+      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "confidence": 0.543,
       "source": {
-        "type": "doc",
-        "url": "https://open.bigmodel.cn/dev/api",
-        "weight": 0.75
+        "type": "github_search_hint",
+        "url": "https://github.com/search?q=doubao+prompt&type=code",
+        "weight": 0.45
       },
-      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
     }
   ]
 }
