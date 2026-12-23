@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T11:03:04.112Z",
+  "generatedAt": "2026-12-23T18:21:54.871Z",
   "changes": [
     {
-      "detectedAt": "2026-12-23T11:03:04.112Z",
+      "detectedAt": "2026-12-23T18:21:54.871Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "d26c65fa153dbf79aa233c4b74ed3ed2246bc17b7a734898ba3c2d72392ed9fe",
-      "newHash": "63af6543a099e5d2f8258ec2fcb83394e729bf3431b40d4ca079c377d9cb1472",
+      "previousHash": "63af6543a099e5d2f8258ec2fcb83394e729bf3431b40d4ca079c377d9cb1472",
+      "newHash": "81411481d0964d2d7627187b48ee2fd11143d6bcde849dafd820a5283534640c",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -14,6 +14,20 @@
         "weight": 0.7
       },
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+    },
+    {
+      "detectedAt": "2026-12-23T18:21:54.871Z",
+      "toolId": "glm",
+      "toolName": "GLM",
+      "previousHash": "d5e1a2668c1f8ce2b4d7b18f7821e47497cfe68105d7c9275935e66bdacc70dd",
+      "newHash": "e58fad177a6da912109d380a19f6ec2370e9791f9e0cfbad4937d4f28268639f",
+      "confidence": 0.834,
+      "source": {
+        "type": "doc",
+        "url": "https://open.bigmodel.cn/dev/api",
+        "weight": 0.75
+      },
+      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
     }
   ]
 }
