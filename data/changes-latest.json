@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T11:11:10.666Z",
+  "generatedAt": "2026-12-24T18:01:06.579Z",
   "changes": [
     {
-      "detectedAt": "2026-12-24T11:11:10.666Z",
+      "detectedAt": "2026-12-24T18:01:06.579Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "0dc27b1df61c1e4dcbbd5bc6d01733c3d9eb4c2de232cebd0f26e359818a1a4a",
-      "newHash": "a9ada9717ea356162ff163615ac4e9a2cffec333ce635df2a064e736ce74736c",
+      "previousHash": "a9ada9717ea356162ff163615ac4e9a2cffec333ce635df2a064e736ce74736c",
+      "newHash": "66b1cbdb9b335093bc1dce9261579923281045e75ab5f0e3d33bd868b9a1b073",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,18 +16,18 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-24T11:11:10.666Z",
-      "toolId": "kimi",
-      "toolName": "Kimi",
-      "previousHash": "b2d8f4561632a56e8672e52d982a427469e938670c0e4dd37f4a375ea070d679",
-      "newHash": "75a6dd508207ca5847c450a680f1dae22de4a5dd6771418f6e031d217761a55a",
-      "confidence": 0.848,
+      "detectedAt": "2026-12-24T18:01:06.579Z",
+      "toolId": "doubao",
+      "toolName": "Doubao",
+      "previousHash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
+      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "confidence": 0.543,
       "source": {
-        "type": "doc",
-        "url": "https://platform.moonshot.ai/docs",
-        "weight": 0.75
+        "type": "github_search_hint",
+        "url": "https://github.com/search?q=doubao+prompt&type=code",
+        "weight": 0.45
       },
-      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
     }
   ]
 }
