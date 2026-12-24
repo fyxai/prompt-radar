@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:01:06.579Z",
+  "generatedAt": "2026-12-24T23:49:44.112Z",
   "tools": {
     "claude-code": [
       {
@@ -2766,6 +2766,20 @@
         "toolName": "Claude Code",
         "previousHash": "a9ada9717ea356162ff163615ac4e9a2cffec333ce635df2a064e736ce74736c",
         "newHash": "66b1cbdb9b335093bc1dce9261579923281045e75ab5f0e3d33bd868b9a1b073",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2026-12-24T23:49:44.112Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "66b1cbdb9b335093bc1dce9261579923281045e75ab5f0e3d33bd868b9a1b073",
+        "newHash": "dae3bd667016b41b34f19c42e48bea031413a72ba2ee23f3045572b9e2bd8acf",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -22901,6 +22915,20 @@
           "weight": 0.75
         },
         "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+      },
+      {
+        "detectedAt": "2026-12-24T23:49:44.112Z",
+        "toolId": "kimi",
+        "toolName": "Kimi",
+        "previousHash": "75a6dd508207ca5847c450a680f1dae22de4a5dd6771418f6e031d217761a55a",
+        "newHash": "6e4c5793824d4157c44a8516250841caa7b905359217c89e1e484c4dff83b564",
+        "confidence": 0.848,
+        "source": {
+          "type": "doc",
+          "url": "https://platform.moonshot.ai/docs",
+          "weight": 0.75
+        },
+        "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
       }
     ],
     "glm": [
@@ -24800,6 +24828,20 @@
         "toolName": "GLM",
         "previousHash": "ffbbee3ba00aeb499744917d4c5f0fc348a345bf5718b15215533a4aa29b5b8d",
         "newHash": "313302968eb260b971390902afbe8b78d3c771bf2a7698888bf4072678628963",
+        "confidence": 0.834,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2026-12-24T23:49:44.112Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "313302968eb260b971390902afbe8b78d3c771bf2a7698888bf4072678628963",
+        "newHash": "8ba02dd1bd8c4c9b111182afdcf9dc3eb4dcb551580d2d05dc20928fa38bc6ef",
         "confidence": 0.834,
         "source": {
           "type": "doc",
@@ -28939,6 +28981,20 @@
           "weight": 0.45
         },
         "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
+      },
+      {
+        "detectedAt": "2026-12-24T23:49:44.112Z",
+        "toolId": "doubao",
+        "toolName": "Doubao",
+        "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+        "newHash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
+        "confidence": 0.798,
+        "source": {
+          "type": "doc",
+          "url": "https://www.volcengine.com/docs/82379",
+          "weight": 0.75
+        },
+        "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
       }
     ]
   }
