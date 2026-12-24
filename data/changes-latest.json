@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T23:53:51.409Z",
+  "generatedAt": "2026-12-24T03:59:24.429Z",
   "changes": [
     {
-      "detectedAt": "2026-12-23T23:53:51.409Z",
+      "detectedAt": "2026-12-24T03:59:24.429Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "81411481d0964d2d7627187b48ee2fd11143d6bcde849dafd820a5283534640c",
-      "newHash": "f9d1ab217376d8a89b2e1fe3174b8f6cee9be21e0adbecd471e3f22f2009c9d2",
+      "previousHash": "f9d1ab217376d8a89b2e1fe3174b8f6cee9be21e0adbecd471e3f22f2009c9d2",
+      "newHash": "0dc27b1df61c1e4dcbbd5bc6d01733c3d9eb4c2de232cebd0f26e359818a1a4a",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,25 +16,11 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-23T23:53:51.409Z",
-      "toolId": "kimi",
-      "toolName": "Kimi",
-      "previousHash": "44597a1c320c0f05f6d084c2db60efea90cec75688d6ff95bfcffbfdef5764b6",
-      "newHash": "b2d8f4561632a56e8672e52d982a427469e938670c0e4dd37f4a375ea070d679",
-      "confidence": 0.848,
-      "source": {
-        "type": "doc",
-        "url": "https://platform.moonshot.ai/docs",
-        "weight": 0.75
-      },
-      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
-    },
-    {
-      "detectedAt": "2026-12-23T23:53:51.409Z",
+      "detectedAt": "2026-12-24T03:59:24.429Z",
       "toolId": "glm",
       "toolName": "GLM",
-      "previousHash": "e58fad177a6da912109d380a19f6ec2370e9791f9e0cfbad4937d4f28268639f",
-      "newHash": "ffbbee3ba00aeb499744917d4c5f0fc348a345bf5718b15215533a4aa29b5b8d",
+      "previousHash": "ffbbee3ba00aeb499744917d4c5f0fc348a345bf5718b15215533a4aa29b5b8d",
+      "newHash": "313302968eb260b971390902afbe8b78d3c771bf2a7698888bf4072678628963",
       "confidence": 0.834,
       "source": {
         "type": "doc",
