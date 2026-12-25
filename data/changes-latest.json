@@ -1,4 +1,33 @@
 {
-  "generatedAt": "2026-12-25T03:45:34.966Z",
-  "changes": []
+  "generatedAt": "2026-12-25T11:13:03.064Z",
+  "changes": [
+    {
+      "detectedAt": "2026-12-25T11:13:03.064Z",
+      "toolId": "kimi",
+      "toolName": "Kimi",
+      "previousHash": "6e4c5793824d4157c44a8516250841caa7b905359217c89e1e484c4dff83b564",
+      "newHash": "2694f207de6ccfaca8ed11f0aa5ea3079c5f50f6b5ad9cbe8129be23774db99a",
+      "confidence": 0.848,
+      "source": {
+        "type": "doc",
+        "url": "https://platform.moonshot.ai/docs",
+        "weight": 0.75
+      },
+      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+    },
+    {
+      "detectedAt": "2026-12-25T11:13:03.064Z",
+      "toolId": "glm",
+      "toolName": "GLM",
+      "previousHash": "8ba02dd1bd8c4c9b111182afdcf9dc3eb4dcb551580d2d05dc20928fa38bc6ef",
+      "newHash": "ae4246f75a8b2845af28363fdf15746f7283ee83a3cd494533d6b373022ff21a",
+      "confidence": 0.834,
+      "source": {
+        "type": "doc",
+        "url": "https://open.bigmodel.cn/dev/api",
+        "weight": 0.75
+      },
+      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+    }
+  ]
 }
