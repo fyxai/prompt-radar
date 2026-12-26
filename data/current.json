@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:04:38.898Z",
+  "generatedAt": "2026-12-26T23:13:15.638Z",
   "tools": {
     "claude-code": {
       "id": "claude-code",
@@ -8,7 +8,7 @@
         "claude code",
         "claude-code"
       ],
-      "lastCheckedAt": "2026-12-26T17:04:38.898Z",
+      "lastCheckedAt": "2026-12-26T23:13:15.638Z",
       "topCandidate": {
         "hash": "14e2815112cb1e39faaa871bd17a7f08acc5e0ae764adabfb261c1419724195f",
         "confidence": 0.835,
@@ -21,16 +21,6 @@
       },
       "evidence": [
         {
-          "hash": "f11db8f97e8459091948b04bcd80322d523b0984c6ad1bb4d79903baf0107e1d",
-          "confidence": 0.543,
-          "source": {
-            "type": "github_search_hint",
-            "url": "https://github.com/search?q=claude+code+system+prompt&type=code",
-            "weight": 0.45
-          },
-          "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
-        },
-        {
           "hash": "14e2815112cb1e39faaa871bd17a7f08acc5e0ae764adabfb261c1419724195f",
           "confidence": 0.835,
           "source": {
@@ -41,13 +31,19 @@
           "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
         }
       ],
-      "evidenceHash": "6e90683a4a4a23fd726a2fbb434c70012cbd604ba6c4762c33a46e9e6b94bb1c",
+      "evidenceHash": "6de0712139255c772ae57088aa2ddde5eb455feac2c2e1f30f1ba3c413569cd5",
       "failures": [
         {
           "type": "github_file",
           "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/system-prompt.md",
           "error": "HTTP 404",
-          "fetchedAt": "2026-12-26T17:04:38.898Z"
+          "fetchedAt": "2026-12-26T23:13:15.639Z"
+        },
+        {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=claude+code+system+prompt&type=code",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:15.707Z"
         }
       ],
       "fallbackUsed": false
@@ -58,7 +54,7 @@
       "aliases": [
         "kiro"
       ],
-      "lastCheckedAt": "2026-12-26T17:04:38.898Z",
+      "lastCheckedAt": "2026-12-26T23:13:15.638Z",
       "topCandidate": {
         "hash": "78ce6a5e2068de3bea1d198933e3206c8c986ecec98f92b63ffd59e5a9c10715",
         "confidence": 0.811,
@@ -79,30 +75,23 @@
             "weight": 0.75
           },
           "preview": "Docs - Kiro Skip to main content Get Started Installation Authentication Your first project Models Overview Available models Reasoning effort AWS GovCloud (US) models Features How …"
-        },
-        {
-          "hash": "9d9f281364ac6767bbb5980a7c6eb02e4407c47856a1e4e9f674487721ad02d2",
-          "confidence": 0.543,
-          "source": {
-            "type": "github_search_hint",
-            "url": "https://github.com/search?q=kiro+prompt&type=code",
-            "weight": 0.45
-          },
-          "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
-        },
-        {
-          "hash": "8b45710c0eb6865b6953b2a93ee82e8a7c128b5142ba6dfa8752ef26d7b940ac",
-          "confidence": 0.504,
-          "source": {
-            "type": "gist",
-            "url": "https://gist.github.com/search?q=kiro+prompt",
-            "weight": 0.35
-          },
-          "preview": "Search · kiro prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your se…"
         }
       ],
-      "evidenceHash": "37376e100ce1e0ec17068b7f453b64a302b76243d7a3d18ad2a774fa24821f9b",
-      "failures": [],
+      "evidenceHash": "80c046a724ba0e1948ed8ecb07bceaf5eb84a5263ddc52eb3f653333b792f96f",
+      "failures": [
+        {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=kiro+prompt&type=code",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:16.012Z"
+        },
+        {
+          "type": "gist",
+          "url": "https://gist.github.com/search?q=kiro+prompt",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:16.013Z"
+        }
+      ],
       "fallbackUsed": false
     },
     "codex": {
@@ -112,7 +101,7 @@
         "codex",
         "openai codex"
       ],
-      "lastCheckedAt": "2026-12-26T17:04:38.898Z",
+      "lastCheckedAt": "2026-12-26T23:13:15.638Z",
       "topCandidate": {
         "hash": "b431d87ae32d0e91a65efb9ef532492b2794f2b51c5cabb4187f487a3ce940ef",
         "confidence": 0.86,
@@ -133,30 +122,23 @@
             "weight": 0.85
           },
           "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
-        },
-        {
-          "hash": "9ef22eaedd6e870a25185b365cbe8262f995dd0ec44f3b7ff912541c336a90b9",
-          "confidence": 0.543,
-          "source": {
-            "type": "github_search_hint",
-            "url": "https://github.com/search?q=codex+system+prompt&type=code",
-            "weight": 0.45
-          },
-          "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
-        },
-        {
-          "hash": "86c5d6d6f30e57302632d2716b62ebfcf925fa01c6566fbab75fcf007b582b5a",
-          "confidence": 0.507,
-          "source": {
-            "type": "gist",
-            "url": "https://gist.github.com/search?q=codex+prompt",
-            "weight": 0.35
-          },
-          "preview": "Search · codex prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your s…"
         }
       ],
-      "evidenceHash": "a7b766aca50431fd4108dd96831818fd0381416093a4f20c39b2bbb2e86dff95",
-      "failures": [],
+      "evidenceHash": "358e87ff890f6cc7d3e35ee3a070e49cf399f507a914e1c855dbd66072f47210",
+      "failures": [
+        {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=codex+system+prompt&type=code",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:16.271Z"
+        },
+        {
+          "type": "gist",
+          "url": "https://gist.github.com/search?q=codex+prompt",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:16.272Z"
+        }
+      ],
       "fallbackUsed": false
     },
     "antigravity": {
@@ -165,7 +147,7 @@
       "aliases": [
         "antigravity"
       ],
-      "lastCheckedAt": "2026-12-26T17:04:38.898Z",
+      "lastCheckedAt": "2026-12-26T23:13:15.638Z",
       "topCandidate": {
         "hash": "6a1bc3f97a3042088524bc7d3156d445aace419ea6e7c3f2564ed50e4b12a196",
         "confidence": 0.543,
@@ -204,10 +186,22 @@
           "type": "doc",
           "url": "https://antigravity.ai",
           "error": "Content too short after normalization",
-          "fetchedAt": "2026-12-26T17:04:42.217Z"
+          "fetchedAt": "2026-12-26T23:13:16.408Z"
+        },
+        {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=antigravity+prompt&type=code",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:16.409Z"
+        },
+        {
+          "type": "gist",
+          "url": "https://gist.github.com/search?q=antigravity+ai+prompt",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:16.409Z"
         }
       ],
-      "fallbackUsed": false
+      "fallbackUsed": true
     },
     "gemini-cli": {
       "id": "gemini-cli",
@@ -216,7 +210,7 @@
         "gemini cli",
         "gemini-cli"
       ],
-      "lastCheckedAt": "2026-12-26T17:04:38.898Z",
+      "lastCheckedAt": "2026-12-26T23:13:15.638Z",
       "topCandidate": {
         "hash": "06d05c0de48a24f14b1ffff535177257955e6ac1a99f8d724c620865d610439e",
         "confidence": 0.858,
@@ -237,30 +231,23 @@
             "weight": 0.85
           },
           "preview": "Docs - Gemini API | Google AI Studio &gt; ## AI Agent Context &gt; - Full documentation index: https://aistudio.google.com/llms.txt &gt; - Gemini Docs MCP server (consistent live i…"
-        },
-        {
-          "hash": "ea362a9cae14b93f3ef9775a10765b002f1f45b14f193747131396be3d158e90",
-          "confidence": 0.543,
-          "source": {
-            "type": "github_search_hint",
-            "url": "https://github.com/search?q=gemini+cli+prompt&type=code",
-            "weight": 0.45
-          },
-          "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
-        },
-        {
-          "hash": "bd2ec1da5ab7fd8d3b6ec63f561da693d204857e190abccdd59b4b538dfc9687",
-          "confidence": 0.502,
-          "source": {
-            "type": "gist",
-            "url": "https://gist.github.com/search?q=gemini+cli+prompt",
-            "weight": 0.35
-          },
-          "preview": "Search · gemini cli prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh y…"
         }
       ],
-      "evidenceHash": "0fa3260828e7265766e36594ebb50d5d5bd17f79dd67a812bd912e75c9caf4a2",
-      "failures": [],
+      "evidenceHash": "de78d74cfb2c7faf6ee1dda20dbb5183b5b6bbda14ac462d763dd4f90f543269",
+      "failures": [
+        {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=gemini+cli+prompt&type=code",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:16.478Z"
+        },
+        {
+          "type": "gist",
+          "url": "https://gist.github.com/search?q=gemini+cli+prompt",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:16.479Z"
+        }
+      ],
       "fallbackUsed": false
     },
     "kimi": {
@@ -270,7 +257,7 @@
         "kimi",
         "moonshot kimi"
       ],
-      "lastCheckedAt": "2026-12-26T17:04:38.898Z",
+      "lastCheckedAt": "2026-12-26T23:13:15.638Z",
       "topCandidate": {
         "hash": "604a4d4a251c8df663581c2f578dece24bce6a8f352ff5d2572b7673cab7dcbf",
         "confidence": 0.848,
@@ -291,30 +278,23 @@
             "weight": 0.75
           },
           "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
-        },
-        {
-          "hash": "46be209daccd9628f49bc2d580f1e182810fd64ba60d9527dd52a5f6edc7943a",
-          "confidence": 0.543,
-          "source": {
-            "type": "github_search_hint",
-            "url": "https://github.com/search?q=kimi+prompt&type=code",
-            "weight": 0.45
-          },
-          "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
-        },
-        {
-          "hash": "27ccd601d7d18cb3e8770500abc4f73f30a60c462372c182ca0d15190ced4612",
-          "confidence": 0.506,
-          "source": {
-            "type": "gist",
-            "url": "https://gist.github.com/search?q=kimi+prompt",
-            "weight": 0.35
-          },
-          "preview": "Search · kimi prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your se…"
         }
       ],
-      "evidenceHash": "5034be3182da6967d46d0087fde342bb7827fa976fe892d5738c894796cab6ab",
-      "failures": [],
+      "evidenceHash": "2a459f5a522125ce1fa88ae833264f40028b320eccf0d79eea98e8219abcd013",
+      "failures": [
+        {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=kimi+prompt&type=code",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:17.274Z"
+        },
+        {
+          "type": "gist",
+          "url": "https://gist.github.com/search?q=kimi+prompt",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:17.275Z"
+        }
+      ],
       "fallbackUsed": false
     },
     "glm": {
@@ -324,7 +304,7 @@
         "glm",
         "chatglm"
       ],
-      "lastCheckedAt": "2026-12-26T17:04:38.898Z",
+      "lastCheckedAt": "2026-12-26T23:13:15.638Z",
       "topCandidate": {
         "hash": "79b42c6efe0bb11bc0a6de5fe3b39c90d1b0e921451d7fa6bca0fe4e9cb1b8d2",
         "confidence": 0.834,
@@ -345,30 +325,23 @@
             "weight": 0.75
           },
           "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
-        },
-        {
-          "hash": "4a26ae905ef60e0db4ec56d0c8eff88488944ecefa2fff1997ae48edf35d9276",
-          "confidence": 0.543,
-          "source": {
-            "type": "github_search_hint",
-            "url": "https://github.com/search?q=chatglm+prompt&type=code",
-            "weight": 0.45
-          },
-          "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
-        },
-        {
-          "hash": "b5b8071626d542a2bfbf6a2ebee970af01caf94252dca8f680e71c6ee96d9485",
-          "confidence": 0.503,
-          "source": {
-            "type": "gist",
-            "url": "https://gist.github.com/search?q=chatglm+prompt",
-            "weight": 0.35
-          },
-          "preview": "Search · chatglm prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your…"
         }
       ],
-      "evidenceHash": "48d5e70514990e9f54300cb4fd689846343b861002ff5a0aabc837729362ab2a",
-      "failures": [],
+      "evidenceHash": "23a0f85e68e7804b21d703d58180d888044d395414314e31c36bfce9727ea606",
+      "failures": [
+        {
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=chatglm+prompt&type=code",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:19.715Z"
+        },
+        {
+          "type": "gist",
+          "url": "https://gist.github.com/search?q=chatglm+prompt",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:19.715Z"
+        }
+      ],
       "fallbackUsed": false
     },
     "doubao": {
@@ -378,46 +351,42 @@
         "doubao",
         "volcengine doubao"
       ],
-      "lastCheckedAt": "2026-12-26T17:04:38.898Z",
+      "lastCheckedAt": "2026-12-26T23:13:15.638Z",
       "topCandidate": {
-        "hash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-        "confidence": 0.543,
+        "hash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
+        "confidence": 0.798,
         "source": {
-          "type": "github_search_hint",
-          "url": "https://github.com/search?q=doubao+prompt&type=code",
-          "weight": 0.45
+          "type": "doc",
+          "url": "https://www.volcengine.com/docs/82379",
+          "weight": 0.75
         },
-        "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
+        "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
       },
       "evidence": [
         {
-          "hash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-          "confidence": 0.543,
+          "hash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
+          "confidence": 0.798,
           "source": {
-            "type": "github_search_hint",
-            "url": "https://github.com/search?q=doubao+prompt&type=code",
-            "weight": 0.45
+            "type": "doc",
+            "url": "https://www.volcengine.com/docs/82379",
+            "weight": 0.75
           },
-          "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
-        },
-        {
-          "hash": "d2f4cce53cb1d4b24824183be971f33c4a85deae6ae0367e10fa18d543e5182a",
-          "confidence": 0.508,
-          "source": {
-            "type": "gist",
-            "url": "https://gist.github.com/search?q=doubao+prompt",
-            "weight": 0.35
-          },
-          "preview": "Search · doubao prompt · GitHub Skip to content All gists Back to GitHub Sign in Sign up Sign&nbsp;in Sign&nbsp;up You signed in with another tab or window. Reload to refresh your …"
+          "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
         }
       ],
-      "evidenceHash": "72535c8eebd281abe232a103683307410faade45359229eecb7668188cdbc347",
+      "evidenceHash": "5bfda9ac0d14ba7439575311b44bf3bba2a5931a935e13ed42fa12e901455afd",
       "failures": [
         {
-          "type": "doc",
-          "url": "https://www.volcengine.com/docs/82379",
-          "error": "This operation was aborted",
-          "fetchedAt": "2026-12-26T17:04:46.965Z"
+          "type": "github_search_hint",
+          "url": "https://github.com/search?q=doubao+prompt&type=code",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:20.992Z"
+        },
+        {
+          "type": "gist",
+          "url": "https://gist.github.com/search?q=doubao+prompt",
+          "error": "HTTP 403",
+          "fetchedAt": "2026-12-26T23:13:20.993Z"
         }
       ],
       "fallbackUsed": false
