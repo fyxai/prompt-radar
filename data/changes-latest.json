@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T03:47:35.811Z",
+  "generatedAt": "2026-12-28T12:38:07.757Z",
   "changes": [
     {
-      "detectedAt": "2026-12-28T03:47:35.811Z",
+      "detectedAt": "2026-12-28T12:38:07.757Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "a83bf7143c9a3c16186686473b1f2e197f7c2861eacc3afde0748d9e2b4dfb70",
-      "newHash": "337928f5804f1f89a1bafd383adc45113cfaa8a70ecb7ed604c239ef7bcf1160",
+      "previousHash": "337928f5804f1f89a1bafd383adc45113cfaa8a70ecb7ed604c239ef7bcf1160",
+      "newHash": "32a2091ce9e8ab84c0e0ab412b33cb5e416b0aebe7895dc9eefe0e5d366e6001",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -14,6 +14,20 @@
         "weight": 0.7
       },
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+    },
+    {
+      "detectedAt": "2026-12-28T12:38:07.757Z",
+      "toolId": "kimi",
+      "toolName": "Kimi",
+      "previousHash": "a0ee100a2afcea9a22df3da0b1e62a6425f043875604f6c23c592943cf673b95",
+      "newHash": "9fc380460c69114bd4603314ee7ba49d9a67e1e194ec345c8594969cd64461ac",
+      "confidence": 0.848,
+      "source": {
+        "type": "doc",
+        "url": "https://platform.moonshot.ai/docs",
+        "weight": 0.75
+      },
+      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
     }
   ]
 }
