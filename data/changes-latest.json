@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T11:48:31.912Z",
+  "generatedAt": "2026-12-29T19:20:48.355Z",
   "changes": [
     {
-      "detectedAt": "2026-12-29T11:48:31.912Z",
+      "detectedAt": "2026-12-29T19:20:48.355Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "c329c213538c876deab9647ff2d66b34ce03f30c6e33514b54fd36c5473b3177",
-      "newHash": "0ae238c6f273390c58abfa2bd431e2aca23201d635a7db6a5790005b260c3510",
+      "previousHash": "0ae238c6f273390c58abfa2bd431e2aca23201d635a7db6a5790005b260c3510",
+      "newHash": "0381c37932c69acfe055d0e7d30aab66538011784f6c22efe043286637fc4db7",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,11 +16,11 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-29T11:48:31.912Z",
+      "detectedAt": "2026-12-29T19:20:48.355Z",
       "toolId": "codex",
       "toolName": "Codex",
-      "previousHash": "b431d87ae32d0e91a65efb9ef532492b2794f2b51c5cabb4187f487a3ce940ef",
-      "newHash": "e863bbe5b04845fd6997be4113306b4f85b8f91a3f9d9609ce6f2a444aae90c1",
+      "previousHash": "e863bbe5b04845fd6997be4113306b4f85b8f91a3f9d9609ce6f2a444aae90c1",
+      "newHash": "424d99ac7780a42ea20fdacd0a9fccb41a792618d9b017775791b255624428e0",
       "confidence": 0.86,
       "source": {
         "type": "doc",
@@ -30,11 +30,11 @@
       "preview": "OpenAI API Platform Documentation For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Chat…"
     },
     {
-      "detectedAt": "2026-12-29T11:48:31.912Z",
+      "detectedAt": "2026-12-29T19:20:48.355Z",
       "toolId": "kimi",
       "toolName": "Kimi",
-      "previousHash": "2a8447151e488415029ab05db866e9f79c6c60db0cec949f75fd0a0dafbdbcba",
-      "newHash": "2a7be465c1f48ddfa63ee7813713cf4e9727f0ca2a790bedee6885f26db01a77",
+      "previousHash": "2a7be465c1f48ddfa63ee7813713cf4e9727f0ca2a790bedee6885f26db01a77",
+      "newHash": "5ae523309e2ed04b897db0f4f21fe725bc035f1095f05679864d1a1e05a589df",
       "confidence": 0.848,
       "source": {
         "type": "doc",
@@ -44,18 +44,18 @@
       "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
     },
     {
-      "detectedAt": "2026-12-29T11:48:31.912Z",
+      "detectedAt": "2026-12-29T19:20:48.355Z",
       "toolId": "doubao",
       "toolName": "Doubao",
-      "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-      "newHash": "9536880fb2efd6922814907fbaed7c2622e1a9ede9899329b45c526fefbb2a32",
-      "confidence": 0.798,
+      "previousHash": "9536880fb2efd6922814907fbaed7c2622e1a9ede9899329b45c526fefbb2a32",
+      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "confidence": 0.543,
       "source": {
-        "type": "doc",
-        "url": "https://www.volcengine.com/docs/82379",
-        "weight": 0.75
+        "type": "github_search_hint",
+        "url": "https://github.com/search?q=doubao+prompt&type=code",
+        "weight": 0.45
       },
-      "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
+      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
     }
   ]
 }
