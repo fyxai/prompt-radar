@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T12:38:07.757Z",
+  "generatedAt": "2026-12-29T00:20:12.972Z",
   "changes": [
     {
-      "detectedAt": "2026-12-28T12:38:07.757Z",
+      "detectedAt": "2026-12-29T00:20:12.972Z",
       "toolId": "claude-code",
       "toolName": "Claude Code",
-      "previousHash": "337928f5804f1f89a1bafd383adc45113cfaa8a70ecb7ed604c239ef7bcf1160",
-      "newHash": "32a2091ce9e8ab84c0e0ab412b33cb5e416b0aebe7895dc9eefe0e5d366e6001",
+      "previousHash": "32a2091ce9e8ab84c0e0ab412b33cb5e416b0aebe7895dc9eefe0e5d366e6001",
+      "newHash": "c329c213538c876deab9647ff2d66b34ce03f30c6e33514b54fd36c5473b3177",
       "confidence": 0.835,
       "source": {
         "type": "doc",
@@ -16,11 +16,11 @@
       "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
     },
     {
-      "detectedAt": "2026-12-28T12:38:07.757Z",
+      "detectedAt": "2026-12-29T00:20:12.972Z",
       "toolId": "kimi",
       "toolName": "Kimi",
-      "previousHash": "a0ee100a2afcea9a22df3da0b1e62a6425f043875604f6c23c592943cf673b95",
-      "newHash": "9fc380460c69114bd4603314ee7ba49d9a67e1e194ec345c8594969cd64461ac",
+      "previousHash": "9fc380460c69114bd4603314ee7ba49d9a67e1e194ec345c8594969cd64461ac",
+      "newHash": "2a8447151e488415029ab05db866e9f79c6c60db0cec949f75fd0a0dafbdbcba",
       "confidence": 0.848,
       "source": {
         "type": "doc",
@@ -28,6 +28,34 @@
         "weight": 0.75
       },
       "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+    },
+    {
+      "detectedAt": "2026-12-29T00:20:12.972Z",
+      "toolId": "glm",
+      "toolName": "GLM",
+      "previousHash": "512dc8d7fe597c670863a7a53c946e2694ebf31c5970500a9e12990b19493dd8",
+      "newHash": "55832f3864cd3240c0a4f8cf416a1554b5dbe1a4b648cb346c2204388d3d89ac",
+      "confidence": 0.834,
+      "source": {
+        "type": "doc",
+        "url": "https://open.bigmodel.cn/dev/api",
+        "weight": 0.75
+      },
+      "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+    },
+    {
+      "detectedAt": "2026-12-29T00:20:12.972Z",
+      "toolId": "doubao",
+      "toolName": "Doubao",
+      "previousHash": "a8c2bfd433c42f741ef3c9f5772b64fde6065bea929b9a86e603c74a507ea7b7",
+      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "confidence": 0.543,
+      "source": {
+        "type": "github_search_hint",
+        "url": "https://github.com/search?q=doubao+prompt&type=code",
+        "weight": 0.45
+      },
+      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
     }
   ]
 }
