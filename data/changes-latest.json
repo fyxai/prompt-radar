@@ -1,19 +1,33 @@
 {
-  "generatedAt": "2026-12-31T00:43:19.631Z",
+  "generatedAt": "2026-12-31T11:43:32.089Z",
   "changes": [
     {
-      "detectedAt": "2026-12-31T00:43:19.631Z",
+      "detectedAt": "2026-12-31T11:43:32.089Z",
+      "toolId": "kimi",
+      "toolName": "Kimi",
+      "previousHash": "bd536f22073ed8056c3829b93c5be849f14e14b0fafa0d1383b9ed0557b1ec59",
+      "newHash": "63160338f24225c2f088f4410e7ac525ddcc261c63ab828d855c0db4c13e8072",
+      "confidence": 0.848,
+      "source": {
+        "type": "doc",
+        "url": "https://platform.moonshot.ai/docs",
+        "weight": 0.75
+      },
+      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+    },
+    {
+      "detectedAt": "2026-12-31T11:43:32.089Z",
       "toolId": "doubao",
       "toolName": "Doubao",
-      "previousHash": "9536880fb2efd6922814907fbaed7c2622e1a9ede9899329b45c526fefbb2a32",
-      "newHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
-      "confidence": 0.543,
+      "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "newHash": "9536880fb2efd6922814907fbaed7c2622e1a9ede9899329b45c526fefbb2a32",
+      "confidence": 0.798,
       "source": {
-        "type": "github_search_hint",
-        "url": "https://github.com/search?q=doubao+prompt&type=code",
-        "weight": 0.45
+        "type": "doc",
+        "url": "https://www.volcengine.com/docs/82379",
+        "weight": 0.75
       },
-      "preview": "Code search results · GitHub Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, …"
+      "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
     }
   ]
 }
