@@ -1,4 +1,47 @@
 {
-  "generatedAt": "2027-01-01T11:57:02.907Z",
-  "changes": []
+  "generatedAt": "2027-01-01T19:20:34.950Z",
+  "changes": [
+    {
+      "detectedAt": "2027-01-01T19:20:34.950Z",
+      "toolId": "claude-code",
+      "toolName": "Claude Code",
+      "previousHash": "0c6016d8dcab520fb0284d290a942fc1a7dda2644b128fe7fbfec5d70a9521fe",
+      "newHash": "a8ddd91b1e54ff45b5b7f91d91c145ef60bccd0a6aefef71312edf683ae3015f",
+      "confidence": 0.835,
+      "source": {
+        "type": "doc",
+        "url": "https://docs.anthropic.com/en/docs/claude-code",
+        "weight": 0.7
+      },
+      "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+    },
+    {
+      "detectedAt": "2027-01-01T19:20:34.950Z",
+      "toolId": "kimi",
+      "toolName": "Kimi",
+      "previousHash": "14596910e6d7d8d6b0fa7b3a4f059fe2985468378c8eb1dc30be8052a0138a35",
+      "newHash": "cc449baf063c87426c4398d866ceab30e1d25e415abb31368aaf58321241a523",
+      "confidence": 0.848,
+      "source": {
+        "type": "doc",
+        "url": "https://platform.moonshot.ai/docs",
+        "weight": 0.75
+      },
+      "preview": "Quickstart - Kimi API Platform Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further.…"
+    },
+    {
+      "detectedAt": "2027-01-01T19:20:34.950Z",
+      "toolId": "doubao",
+      "toolName": "Doubao",
+      "previousHash": "c3cd244b8a7a48f5ff5fca395d7d84b40cffadccd66714b420e220fdca473a45",
+      "newHash": "9536880fb2efd6922814907fbaed7c2622e1a9ede9899329b45c526fefbb2a32",
+      "confidence": 0.798,
+      "source": {
+        "type": "doc",
+        "url": "https://www.volcengine.com/docs/82379",
+        "weight": 0.75
+      },
+      "preview": "You need to enable JavaScript to run this app. 火山方舟-火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 文档指南 请输入 入门 产品简介 快速入门 模型价格 Agent 场景模型调用…"
+    }
+  ]
 }
