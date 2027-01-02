@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:20:34.950Z",
+  "generatedAt": "2027-01-02T00:58:09.848Z",
   "tools": {
     "claude-code": [
       {
@@ -2976,6 +2976,20 @@
         "toolName": "Claude Code",
         "previousHash": "0c6016d8dcab520fb0284d290a942fc1a7dda2644b128fe7fbfec5d70a9521fe",
         "newHash": "a8ddd91b1e54ff45b5b7f91d91c145ef60bccd0a6aefef71312edf683ae3015f",
+        "confidence": 0.835,
+        "source": {
+          "type": "doc",
+          "url": "https://docs.anthropic.com/en/docs/claude-code",
+          "weight": 0.7
+        },
+        "preview": "Overview - Claude Code Docs Documentation Index Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Sk…"
+      },
+      {
+        "detectedAt": "2027-01-02T00:58:09.848Z",
+        "toolId": "claude-code",
+        "toolName": "Claude Code",
+        "previousHash": "a8ddd91b1e54ff45b5b7f91d91c145ef60bccd0a6aefef71312edf683ae3015f",
+        "newHash": "31e71c0701ec45fcdb6f79e9af02bd8c738f001cc7c47737d05991cd289aa5f1",
         "confidence": 0.835,
         "source": {
           "type": "doc",
@@ -25346,6 +25360,20 @@
         "toolName": "GLM",
         "previousHash": "a30671b0b189b04d023adee35b8857b4e07a033619f7247ed0593f92e5fa3d43",
         "newHash": "aa9d0d360abb516c46f43c955534054f204970b0dd52bc970ec6ebe74af56f43",
+        "confidence": 0.834,
+        "source": {
+          "type": "doc",
+          "url": "https://open.bigmodel.cn/dev/api",
+          "weight": 0.75
+        },
+        "preview": "平台介绍 - 智谱AI开放文档 Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main conten…"
+      },
+      {
+        "detectedAt": "2027-01-02T00:58:09.848Z",
+        "toolId": "glm",
+        "toolName": "GLM",
+        "previousHash": "aa9d0d360abb516c46f43c955534054f204970b0dd52bc970ec6ebe74af56f43",
+        "newHash": "b5afc0d17ed313a1c6e0f011a948b32da8e82f496438f00173b388df7a66d924",
         "confidence": 0.834,
         "source": {
           "type": "doc",
